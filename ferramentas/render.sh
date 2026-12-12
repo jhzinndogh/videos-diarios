@@ -3,7 +3,7 @@
 # Pasta de trabalho: plano.json, palavras.json, voz.wav (de voz.py). Faz mixagem, quadros 3D, encode e QA.
 set -euo pipefail
 source "$(dirname "$0")/env.sh"
-WK="$(cd "$1" && pwd)"; OUT="$2"; mkdir -p "$(dirname "$OUT")"
+WK="$(cd "$1" && pwd)"; mkdir -p "$(dirname "$2")"; OUT="$(cd "$(dirname "$2")" && pwd)/$(basename "$2")"
 CONC="${CONCURRENCY:-$(nproc)}"
 "$PY" "$SISTEMA/ferramentas/mixar.py" "$WK/plano.json" "$WK/palavras.json" "$WK/voz.wav" "$WK/mix.wav"
 exec 9>"$MOTOR/.lock"; flock 9
