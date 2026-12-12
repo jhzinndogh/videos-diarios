@@ -1,13 +1,16 @@
 #!/usr/bin/env bash
-# bash entregar.sh AAAA-MM-DD [publicar] : Release do dia no GitHub (rascunho; "publicar" tira do rascunho)
+# bash entregar.sh AAAA-MM-DD : prepara a entrega do dia -> videos/DATA/notas.md (lista com título, gênero e duração)
+# e um zip dos roteiros. Os vídeos são entregues pelo app (SendUserFile): o GitHub não permite criar Releases
+# nas sessões do Claude Code, e MP4 no git encheria o repositório.
 set -uo pipefail
-cd "$(dirname "$0")/.."; D="$1"; REPO="${REPO:-jhzinndogh/videos-diarios}"
-ls videos/"$D"/*.mp4 >/dev/null || { echo "sem vídeos em videos/$D"; exit 1; }
-gh repo view "$REPO" >/dev/null 2>&1 || { echo "AVISO: repositório $REPO inacessível; entregue os arquivos pelo app"; exit 2; }
-(cd roteiros && zip -qr "../videos/$D/roteiros-$D.zip" "$D")
+cd "$(dirname "$0")/.."; D="$1"
+ls videos/"$D"/*.mp4 >/dev/null 2>&1 || { echo "sem vídeos em videos/$D"; exit 1; }
+rm -f "videos/$D/roteiros-$D.zip"; (cd roteiros && zip -qr "../videos/$D/roteiros-$D.zip" "$D")
 NOTES="videos/$D/notas.md"; echo "# Vídeos de $D" > "$NOTES"
-for f in videos/"$D"/*.mp4; do d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); printf -- "- %s (%d:%02d)\n" "$(basename "$f")" $(( ${d%.*}/60 )) $(( ${d%.*}%60 )) >> "$NOTES"; done
-if gh release view "$D" -R "$REPO" >/dev/null 2>&1; then gh release upload "$D" -R "$REPO" --clobber videos/"$D"/*.mp4 "videos/$D/roteiros-$D.zip"
-else gh release create "$D" -R "$REPO" --draft --title "Vídeos de $D" --notes-file "$NOTES" videos/"$D"/*.mp4 "videos/$D/roteiros-$D.zip"; fi
-[ "${2:-}" = publicar ] && gh release edit "$D" -R "$REPO" --draft=false --notes-file "$NOTES"
-gh release view "$D" -R "$REPO" --json url -q .url
+for r in roteiros/"$D"/*.md; do
+  b=$(basename "$r" .md); f="videos/$D/$b.mp4"
+  t=$(grep -m1 '^# ' "$r" | sed 's/^# //'); g=$(grep -m1 -o '\*\*Gênero:\*\* [^·]*' "$r" | sed 's/\*\*Gênero:\*\* //; s/ *$//')
+  if [ -f "$f" ]; then s=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); s=${s%.*}; printf -- "- %s · %s · %d:%02d\n" "$t" "$g" $((s/60)) $((s%60)) >> "$NOTES"
+  else printf -- "- %s · %s · FALTOU (sem vídeo)\n" "$t" "$g" >> "$NOTES"; fi
+done
+cat "$NOTES"; ls videos/"$D"/*.mp4
