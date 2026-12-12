@@ -1,0 +1,8 @@
+.venv/
+motor/node_modules/
+motor/out/
+motor/.lock
+trabalho/*/
+!trabalho/exemplo/
+videos/
+*.wav

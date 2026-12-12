@@ -1,0 +1,1355 @@
+{
+ "titulo": "Nessa cidade, um visor mostra quantas pessoas pensam em você",
+ "genero": "Comédia Absurda",
+ "lugares": {
+  "praca": {
+   "tipo": "praca",
+   "ceu": "dia",
+   "placas": [
+    "PADARIA",
+    "PREFEITURA",
+    "MERCADO"
+   ],
+   "figurantes": 12
+  },
+  "padaria": {
+   "tipo": "padaria",
+   "placas": [
+    "PADARIA DO HÉLIO",
+    "PÃO DE QUEIJO"
+   ],
+   "figurantes": 5
+  },
+  "onibus": {
+   "tipo": "onibus",
+   "ceu": "dia",
+   "placas": [
+    "LINHA 042"
+   ],
+   "figurantes": 5
+  },
+  "escola": {
+   "tipo": "sala_aula",
+   "placas": [
+    "PROVA HOJE"
+   ],
+   "figurantes": 4
+  }
+ },
+ "elenco": {
+  "eu": {
+   "pele": "#c68a5e",
+   "camisa": "#f2c230",
+   "calca": "#2f3a56",
+   "cabelo": "preto",
+   "estilo": "curto",
+   "bone": "#d63a3a"
+  },
+  "zeca": {
+   "pele": "#f0c7a2",
+   "camisa": "#3fae5a",
+   "calca": "#4a3f35",
+   "cabelo": "ruivo",
+   "estilo": "baguncado"
+  },
+  "helio": {
+   "pele": "#e9c09a",
+   "camisa": "#f4f1ea",
+   "calca": "#6b6f78",
+   "cabelo": "grisalho",
+   "estilo": "careca",
+   "avental": "#ffffff",
+   "barba": "#9a9a9a"
+  },
+  "odete": {
+   "pele": "#e8b48f",
+   "camisa": "#b05aa0",
+   "calca": "#3d4352",
+   "cabelo": "grisalho",
+   "estilo": "coque",
+   "oculos": true,
+   "saia": "#7a3b8f"
+  },
+  "prefeito": {
+   "pele": "#d9a07c",
+   "camisa": "#2b3550",
+   "calca": "#1e1e28",
+   "cabelo": "grisalho",
+   "faixa": "#2f9e4f",
+   "gravata": "#c0392b"
+  },
+  "marlene": {
+   "pele": "#b57a52",
+   "camisa": "#e8eef5",
+   "calca": "#3a3f5a",
+   "cabelo": "castanho",
+   "estilo": "longo",
+   "oculos": "#8a2b22"
+  },
+  "avo": {
+   "pele": "#d8a882",
+   "camisa": "#8a6f4e",
+   "calca": "#3d4352",
+   "cabelo": "branco",
+   "estilo": "careca",
+   "barba": "#eeeeee",
+   "oculos": true
+  },
+  "mae": {
+   "pele": "#c68a5e",
+   "camisa": "#e05a7a",
+   "calca": "#2f3a56",
+   "cabelo": "preto",
+   "estilo": "rabo"
+  },
+  "pass1": {
+   "camisa": "#7f9c86",
+   "cabelo": "loiro",
+   "estilo": "longo"
+  },
+  "pass2": {
+   "camisa": "#9a86a8",
+   "cabelo": "preto",
+   "estilo": "curto",
+   "bone": "#2f3540"
+  }
+ },
+ "figurantes": {
+  "numero": [
+   2,
+   95
+  ]
+ },
+ "tomadas": [
+  {
+   "palavra": 0,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "eu",
+   "mov": "empurra",
+   "mira": 0.5,
+   "atores": {
+    "eu": {
+     "pos": "A",
+     "numero": "0",
+     "cara": "convencido"
+    },
+    "odete": {
+     "pos": "F",
+     "numero": "312",
+     "olha": "eu"
+    },
+    "prefeito": {
+     "pos": "D",
+     "numero": "2000"
+    },
+    "mae": {
+     "pos": "C",
+     "numero": "1"
+    },
+    "zeca": {
+     "pos": "B",
+     "numero": "3"
+    },
+    "avo": {
+     "pos": [
+      -20,
+      6
+     ],
+     "olha": 90,
+     "sentado": true,
+     "numero": "4"
+    }
+   }
+  },
+  {
+   "palavra": 7,
+   "lugar": "praca",
+   "plano": "detalhe",
+   "foco": "eu",
+   "mira": 1.1,
+   "altura": 0.8
+  },
+  {
+   "palavra": 12,
+   "lugar": "praca",
+   "plano": "aberto",
+   "foco": "eu",
+   "mov": "orbita",
+   "lado": 20
+  },
+  {
+   "palavra": 21,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "eu",
+   "tremor": true,
+   "mira": 0.6,
+   "atores": {
+    "eu": {
+     "cara": "preocupado"
+    }
+   }
+  },
+  {
+   "palavra": 25,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "eu",
+   "lado": -20,
+   "atores": {
+    "eu": {
+     "cara": "triste",
+     "pose": "ombros"
+    }
+   }
+  },
+  {
+   "palavra": 29,
+   "lugar": "padaria",
+   "plano": "medio",
+   "foco": "helio",
+   "mov": "whip",
+   "mira": 0.6,
+   "atores": {
+    "helio": {
+     "pos": "D",
+     "numero": "8",
+     "cara": "risada",
+     "mao": "pao",
+     "fala": 2
+    }
+   }
+  },
+  {
+   "palavra": 38,
+   "lugar": "padaria",
+   "plano": "aberto",
+   "foco": "helio",
+   "lado": -25
+  },
+  {
+   "palavra": 46,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "odete",
+   "mov": "whip",
+   "atores": {
+    "odete": {
+     "cara": "convencido",
+     "pose": "bracos_cruzados",
+     "olha": "camera"
+    }
+   }
+  },
+  {
+   "palavra": 53,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "odete",
+   "mov": "orbita",
+   "atores": {
+    "odete": {
+     "cara": "desconfiado",
+     "fala": 2.5,
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 60,
+   "lugar": "praca",
+   "plano": "baixo",
+   "foco": "prefeito",
+   "atores": {
+    "prefeito": {
+     "cara": "orgulhoso",
+     "pose": "acena"
+    }
+   }
+  },
+  {
+   "palavra": 66,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "prefeito",
+   "mira": 0.6,
+   "atores": {
+    "prefeito": {
+     "cara": "nervoso",
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 72,
+   "lugar": "praca",
+   "plano": "detalhe",
+   "foco": "prefeito",
+   "tremor": true,
+   "mira": 1.2,
+   "altura": 0.6,
+   "atores": {
+    "prefeito": {
+     "cara": "medo",
+     "pose": "treme"
+    }
+   }
+  },
+  {
+   "palavra": 77,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "eu",
+   "mov": "empurra",
+   "mira": 0.7,
+   "atores": {
+    "eu": {
+     "cara": "neutro",
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 84,
+   "lugar": "praca",
+   "plano": "detalhe",
+   "foco": "eu",
+   "mira": 1.3,
+   "altura": 1.0,
+   "lado": 10
+  },
+  {
+   "palavra": 90,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "avo",
+   "mov": "orbita",
+   "atores": {
+    "avo": {
+     "cara": "sorriso",
+     "pose": "acena"
+    }
+   }
+  },
+  {
+   "palavra": 96,
+   "lugar": "praca",
+   "plano": "dois",
+   "foco": "mae",
+   "com": "eu",
+   "atores": {
+    "mae": {
+     "olha": "eu",
+     "cara": "sorriso",
+     "fala": 1.6
+    },
+    "eu": {
+     "olha": "mae",
+     "cara": "entediado"
+    }
+   }
+  },
+  {
+   "palavra": 102,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "zeca",
+   "mov": "whip",
+   "atores": {
+    "zeca": {
+     "cara": "sorriso",
+     "pose": "acena",
+     "olha": "camera"
+    },
+    "eu": {
+     "olha": "zeca"
+    },
+    "mae": {
+     "visivel": false
+    }
+   }
+  },
+  {
+   "palavra": 107,
+   "lugar": "praca",
+   "plano": "ombro",
+   "foco": "zeca",
+   "com": "eu",
+   "atores": {
+    "zeca": {
+     "olha": "eu",
+     "cara": "desconfiado",
+     "pose": "bracos_cruzados"
+    }
+   }
+  },
+  {
+   "palavra": 112,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "zeca",
+   "mov": "empurra",
+   "atores": {
+    "zeca": {
+     "cara": "sono",
+     "pose": "pensando"
+    }
+   }
+  },
+  {
+   "palavra": 118,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "zeca",
+   "lado": 18,
+   "atores": {
+    "zeca": {
+     "fala": 2.2
+    }
+   }
+  },
+  {
+   "palavra": 125,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "zeca",
+   "tremor": true,
+   "atores": {
+    "zeca": {
+     "cara": "bravo",
+     "pose": "treme",
+     "brilho": "#ff3030"
+    }
+   }
+  },
+  {
+   "palavra": 129,
+   "lugar": "praca",
+   "plano": "detalhe",
+   "foco": "eu",
+   "mira": 1.3,
+   "altura": 1.0,
+   "atores": {
+    "eu": {
+     "cara": "entediado"
+    }
+   }
+  },
+  {
+   "palavra": 130,
+   "lugar": "praca",
+   "plano": "dois",
+   "foco": "zeca",
+   "com": "eu",
+   "atores": {
+    "zeca": {
+     "cara": "risada",
+     "pose": "ombros",
+     "fala": 2.6,
+     "brilho": null
+    }
+   }
+  },
+  {
+   "palavra": 140,
+   "lugar": "praca",
+   "plano": "baixo",
+   "foco": "eu",
+   "mov": "whip",
+   "atores": {
+    "eu": {
+     "olha": "camera",
+     "cara": "convencido",
+     "pose": "aponta_cima"
+    },
+    "zeca": {
+     "cara": "convencido",
+     "pose": "bracos_cruzados"
+    }
+   }
+  },
+  {
+   "palavra": 149,
+   "lugar": "onibus",
+   "plano": "baixo",
+   "foco": "eu",
+   "mov": "whip",
+   "atores": {
+    "eu": {
+     "pos": "A",
+     "sentado": false,
+     "flutua": 1.0,
+     "pose": "bracos_cima",
+     "cara": "risada",
+     "fala": 5
+    },
+    "zeca": {
+     "pos": "C",
+     "numero": "3",
+     "cara": "nervoso",
+     "pose": "parado"
+    },
+    "pass1": {
+     "pos": "D",
+     "mao": "celular",
+     "pose": "celular",
+     "numero": "6"
+    },
+    "pass2": {
+     "pos": "E",
+     "mao": "celular",
+     "pose": "celular",
+     "numero": "11"
+    }
+   }
+  },
+  {
+   "palavra": 157,
+   "lugar": "onibus",
+   "plano": "close",
+   "foco": "eu",
+   "lado": 15
+  },
+  {
+   "palavra": 159,
+   "lugar": "onibus",
+   "plano": "aberto",
+   "foco": "eu",
+   "lado": 0,
+   "mov": "afasta"
+  },
+  {
+   "palavra": 163,
+   "lugar": "onibus",
+   "cam": {
+    "p": [
+     0,
+     5.5,
+     11
+    ],
+    "l": [
+     0,
+     3,
+     -6
+    ],
+    "fov": 55
+   },
+   "cam2": {
+    "p": [
+     0,
+     5.2,
+     8
+    ],
+    "l": [
+     0,
+     3,
+     -6
+    ],
+    "fov": 55
+   }
+  },
+  {
+   "palavra": 165,
+   "lugar": "onibus",
+   "plano": "close",
+   "foco": "pass1",
+   "lado": -10
+  },
+  {
+   "palavra": 170,
+   "lugar": "onibus",
+   "plano": "detalhe",
+   "foco": "eu",
+   "mira": 1.3,
+   "altura": 1.0,
+   "atores": {
+    "eu": {
+     "cara": "triste",
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 171,
+   "lugar": "escola",
+   "plano": "medio",
+   "foco": "eu",
+   "mov": "whip",
+   "atores": {
+    "eu": {
+     "pos": [
+      3.5,
+      1
+     ],
+     "flutua": 0,
+     "cara": "orgulhoso",
+     "pose": "danca"
+    },
+    "marlene": {
+     "pos": "P",
+     "numero": "30",
+     "olha": "eu"
+    }
+   }
+  },
+  {
+   "palavra": 182,
+   "lugar": "escola",
+   "plano": "medio",
+   "foco": "marlene",
+   "mov": "empurra",
+   "atores": {
+    "marlene": {
+     "olha": "camera",
+     "cara": "bravo",
+     "pose": "bracos_cruzados"
+    }
+   }
+  },
+  {
+   "palavra": 187,
+   "lugar": "escola",
+   "plano": "aberto",
+   "foco": "marlene",
+   "lado": 15,
+   "mov": "orbita"
+  },
+  {
+   "palavra": 196,
+   "lugar": "escola",
+   "plano": "close",
+   "foco": "eu",
+   "atores": {
+    "eu": {
+     "cara": "triste",
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 199,
+   "lugar": "escola",
+   "plano": "detalhe",
+   "foco": "eu",
+   "mira": 1.3,
+   "altura": 1.0
+  },
+  {
+   "palavra": 204,
+   "lugar": "padaria",
+   "plano": "medio",
+   "foco": "eu",
+   "mov": "whip",
+   "atores": {
+    "eu": {
+     "pos": "A",
+     "mao": "prato",
+     "pose": "segura",
+     "cara": "convencido"
+    },
+    "helio": {
+     "pos": "D",
+     "mao": null,
+     "olha": "eu",
+     "cara": "preocupado",
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 207,
+   "lugar": "padaria",
+   "plano": "aberto",
+   "foco": "eu",
+   "lado": 30,
+   "atores": {
+    "eu": {
+     "mao": null,
+     "pose": "bracos_cima",
+     "cara": "risada"
+    }
+   }
+  },
+  {
+   "palavra": 213,
+   "lugar": "padaria",
+   "plano": "aereo",
+   "foco": "eu"
+  },
+  {
+   "palavra": 215,
+   "lugar": "padaria",
+   "plano": "medio",
+   "foco": "helio",
+   "tremor": true,
+   "atores": {
+    "helio": {
+     "cara": "chocado",
+     "pose": "maos_rosto"
+    }
+   }
+  },
+  {
+   "palavra": 220,
+   "lugar": "padaria",
+   "cam": {
+    "p": [
+     -6.5,
+     2.4,
+     6.5
+    ],
+    "l": [
+     -1.5,
+     0.4,
+     1.8
+    ],
+    "fov": 42
+   },
+   "cam2": {
+    "p": [
+     -5.8,
+     2.1,
+     5.6
+    ],
+    "l": [
+     -1.5,
+     0.4,
+     1.8
+    ],
+    "fov": 42
+   }
+  },
+  {
+   "palavra": 226,
+   "lugar": "padaria",
+   "plano": "close",
+   "foco": "eu",
+   "atores": {
+    "eu": {
+     "cara": "triste",
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 227,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "zeca",
+   "mov": "whip",
+   "atores": {
+    "eu": {
+     "pos": "A",
+     "flutua": 0,
+     "cara": "neutro",
+     "olha": "zeca"
+    },
+    "zeca": {
+     "pos": "B",
+     "cara": "convencido",
+     "pose": "pensando",
+     "olha": "camera"
+    }
+   }
+  },
+  {
+   "palavra": 234,
+   "lugar": "praca",
+   "plano": "baixo",
+   "foco": "zeca",
+   "atores": {
+    "zeca": {
+     "pos": [
+      0,
+      -8.8
+     ],
+     "dur": 0,
+     "flutua": 0.9,
+     "pose": "acena",
+     "olha": 0,
+     "cara": "risada"
+    }
+   }
+  },
+  {
+   "palavra": 242,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "zeca",
+   "altura": -2,
+   "tremor": true,
+   "atores": {
+    "zeca": {
+     "pose": "grita",
+     "fala": 1.6,
+     "cara": "risada"
+    }
+   }
+  },
+  {
+   "palavra": 248,
+   "lugar": "praca",
+   "plano": "aereo",
+   "foco": "eu",
+   "mov": "sobe",
+   "atores": {
+    "zeca": {
+     "pose": "aponta"
+    },
+    "eu": {
+     "olha": "camera"
+    }
+   }
+  },
+  {
+   "palavra": 252,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "eu",
+   "mov": "empurra",
+   "atores": {
+    "eu": {
+     "cara": "medo"
+    }
+   }
+  },
+  {
+   "palavra": 257,
+   "lugar": "praca",
+   "plano": "detalhe",
+   "foco": "eu",
+   "tremor": true,
+   "mira": 1.3,
+   "altura": 1.0,
+   "atores": {
+    "eu": {
+     "brilho": "#ff6a00"
+    }
+   }
+  },
+  {
+   "palavra": 261,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "eu",
+   "mira": 0.8,
+   "atores": {
+    "eu": {
+     "pose": "treme",
+     "cara": "medo"
+    }
+   }
+  },
+  {
+   "palavra": 263,
+   "lugar": "praca",
+   "plano": "detalhe",
+   "foco": "eu",
+   "mov": "empurra",
+   "mira": 1.3,
+   "altura": 1.0
+  },
+  {
+   "palavra": 265,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "eu",
+   "flash": true,
+   "mira": 0.7,
+   "atores": {
+    "eu": {
+     "cara": "chocado",
+     "brilho": null,
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 266,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "zeca",
+   "atores": {
+    "zeca": {
+     "cara": "chocado",
+     "pose": "maos_rosto"
+    }
+   }
+  },
+  {
+   "palavra": 270,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "eu",
+   "mov": "afasta",
+   "atores": {
+    "eu": {
+     "cara": "triste",
+     "pose": "olha_baixo"
+    }
+   }
+  },
+  {
+   "palavra": 273,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "avo",
+   "mov": "whip",
+   "atores": {
+    "avo": {
+     "cara": "risada",
+     "pose": "parado",
+     "fala": 1
+    }
+   }
+  },
+  {
+   "palavra": 286,
+   "lugar": "praca",
+   "plano": "close",
+   "foco": "avo",
+   "atores": {
+    "avo": {
+     "cara": "sorriso",
+     "fala": 4.2
+    }
+   }
+  },
+  {
+   "palavra": 290,
+   "lugar": "praca",
+   "plano": "detalhe",
+   "foco": "eu",
+   "mira": 1.3,
+   "altura": 1.0,
+   "atores": {
+    "eu": {
+     "cara": "maravilhado",
+     "pose": "parado"
+    }
+   }
+  },
+  {
+   "palavra": 298,
+   "lugar": "praca",
+   "plano": "aereo",
+   "foco": "eu",
+   "mov": "sobe",
+   "atores": {
+    "eu": {
+     "cara": "risada",
+     "pose": "bracos_cima"
+    }
+   }
+  },
+  {
+   "palavra": 303,
+   "lugar": "praca",
+   "plano": "medio",
+   "foco": "zeca",
+   "mov": "whip",
+   "atores": {
+    "zeca": {
+     "pos": "B",
+     "dur": 0,
+     "flutua": 0,
+     "numero": "0",
+     "cara": "orgulhoso",
+     "pose": "bracos_cruzados",
+     "olha": "camera"
+    },
+    "eu": {
+     "pose": "parado",
+     "cara": "neutro",
+     "olha": "zeca"
+    }
+   }
+  },
+  {
+   "palavra": 316,
+   "lugar": "praca",
+   "plano": "detalhe",
+   "foco": "zeca",
+   "mira": 1.3,
+   "altura": 1.0
+  },
+  {
+   "palavra": 319,
+   "lugar": "praca",
+   "plano": "dois",
+   "foco": "zeca",
+   "com": "eu",
+   "mov": "afasta",
+   "atores": {
+    "zeca": {
+     "cara": "convencido",
+     "fala": 1.6,
+     "olha": "eu"
+    },
+    "eu": {
+     "cara": "entediado"
+    }
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "palavra": 75,
+   "ator": "prefeito",
+   "pose": "maos_rosto"
+  },
+  {
+   "palavra": 217,
+   "ator": "helio",
+   "numero": "58"
+  }
+ ],
+ "adesivos": [
+  {
+   "palavra": 24,
+   "texto": "0",
+   "cor": "#ff5a4a",
+   "em": "eu",
+   "tam": 1.1
+  },
+  {
+   "palavra": 35,
+   "texto": "8",
+   "cor": "#ffffff",
+   "em": "helio",
+   "tam": 1.0
+  },
+  {
+   "palavra": 50,
+   "texto": "312",
+   "cor": "#ffd21f",
+   "em": "odete",
+   "tam": 1.0
+  },
+  {
+   "palavra": 64,
+   "texto": "2.000",
+   "cor": "#ffd21f",
+   "em": "prefeito",
+   "tam": 1.1
+  },
+  {
+   "palavra": 75,
+   "texto": "!!!",
+   "cor": "#ff5a4a",
+   "em": "prefeito",
+   "tam": 0.9
+  },
+  {
+   "palavra": 137,
+   "texto": "?!",
+   "cor": "#ffd21f",
+   "em": "eu",
+   "tam": 0.9
+  },
+  {
+   "palavra": 177,
+   "texto": "CÓ!",
+   "cor": "#ffffff",
+   "em": "eu",
+   "tam": 0.9
+  },
+  {
+   "palavra": 198,
+   "texto": "0",
+   "cor": "#ff5a4a",
+   "em": "eu",
+   "tam": 1.0
+  },
+  {
+   "palavra": 213,
+   "texto": "50",
+   "cor": "#ffd21f",
+   "em": "eu",
+   "tam": 1.0
+  },
+  {
+   "palavra": 217,
+   "texto": "+50",
+   "cor": "#7cf08a",
+   "em": "helio",
+   "tam": 1.0
+  },
+  {
+   "palavra": 260,
+   "texto": "BIP!",
+   "cor": "#ff5a4a",
+   "em": "eu",
+   "tam": 0.9
+  },
+  {
+   "palavra": 295,
+   "texto": "9 + 1 = 0",
+   "cor": "#ffd21f",
+   "em": "eu",
+   "tam": 0.9,
+   "dur": 1.6
+  },
+  {
+   "palavra": 301,
+   "texto": "1000",
+   "cor": "#7cf08a",
+   "em": "eu",
+   "tam": 1.2,
+   "dur": 1.4
+  },
+  {
+   "palavra": 323,
+   "texto": "???",
+   "cor": "#ffd21f",
+   "em": "eu",
+   "tam": 0.9
+  }
+ ],
+ "textos": [
+  {
+   "palavra": 21,
+   "texto": "O meu: zero"
+  },
+  {
+   "palavra": 84,
+   "texto": "Modelo antigo: 1 dígito só"
+  },
+  {
+   "palavra": 145,
+   "texto": "Plano B"
+  },
+  {
+   "palavra": 248,
+   "texto": "A cidade inteira"
+  },
+  {
+   "palavra": 299,
+   "texto": "Mil pessoas"
+  }
+ ],
+ "objetos": [
+  {
+   "lugar": "praca",
+   "tipo": "bola",
+   "segue": "prefeito",
+   "pos": [
+    0.2,
+    0.4,
+    0
+   ],
+   "tam": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "cor": "#9a9a9a",
+   "de": 75,
+   "ate": 82,
+   "anima": "sobe"
+  },
+  {
+   "lugar": "praca",
+   "tipo": "bola",
+   "segue": "prefeito",
+   "pos": [
+    -0.5,
+    1.0,
+    0.2
+   ],
+   "tam": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "cor": "#bdbdbd",
+   "de": 76,
+   "ate": 82,
+   "anima": "sobe"
+  },
+  {
+   "lugar": "escola",
+   "tipo": "caixa",
+   "segue": "eu",
+   "pos": [
+    0,
+    -0.15,
+    0
+   ],
+   "tam": [
+    0.35,
+    0.7,
+    1.0
+   ],
+   "cor": "#e03a2a",
+   "de": 171,
+   "ate": 204
+  },
+  {
+   "lugar": "padaria",
+   "tipo": "caixa",
+   "pos": [
+    -3,
+    0.3,
+    1.8
+   ],
+   "tam": [
+    1.1,
+    0.5,
+    0.6
+   ],
+   "cor": "#c98a3e",
+   "de": 208,
+   "anima": "cai",
+   "rot": 0.4
+  },
+  {
+   "lugar": "padaria",
+   "tipo": "caixa",
+   "pos": [
+    -1,
+    0.3,
+    2.4
+   ],
+   "tam": [
+    1.1,
+    0.5,
+    0.6
+   ],
+   "cor": "#d39248",
+   "de": 209,
+   "anima": "cai",
+   "rot": -0.7
+  },
+  {
+   "lugar": "padaria",
+   "tipo": "caixa",
+   "pos": [
+    -0.5,
+    0.3,
+    1.0
+   ],
+   "tam": [
+    1.1,
+    0.5,
+    0.6
+   ],
+   "cor": "#c98a3e",
+   "de": 210,
+   "anima": "cai",
+   "rot": 1.2
+  },
+  {
+   "lugar": "padaria",
+   "tipo": "caixa",
+   "pos": [
+    -3.4,
+    0.3,
+    -0.2
+   ],
+   "tam": [
+    1.1,
+    0.5,
+    0.6
+   ],
+   "cor": "#d39248",
+   "de": 210,
+   "anima": "cai",
+   "rot": 0.1
+  },
+  {
+   "lugar": "padaria",
+   "tipo": "caixa",
+   "pos": [
+    -2.2,
+    0.3,
+    2.9
+   ],
+   "tam": [
+    1.1,
+    0.5,
+    0.6
+   ],
+   "cor": "#c98a3e",
+   "de": 211,
+   "anima": "cai",
+   "rot": 2.0
+  },
+  {
+   "lugar": "padaria",
+   "tipo": "caixa",
+   "pos": [
+    0.6,
+    0.3,
+    2.0
+   ],
+   "tam": [
+    1.1,
+    0.5,
+    0.6
+   ],
+   "cor": "#d39248",
+   "de": 212,
+   "anima": "cai",
+   "rot": -1.3
+  },
+  {
+   "lugar": "praca",
+   "tipo": "bola",
+   "segue": "eu",
+   "pos": [
+    0.3,
+    0.3,
+    0
+   ],
+   "tam": [
+    1.2,
+    1.2,
+    1.2
+   ],
+   "cor": "#8a8a8a",
+   "de": 261,
+   "ate": 266,
+   "anima": "sobe"
+  },
+  {
+   "lugar": "praca",
+   "tipo": "bola",
+   "segue": "eu",
+   "pos": [
+    -0.5,
+    0.9,
+    0.2
+   ],
+   "tam": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "cor": "#b0b0b0",
+   "de": 262,
+   "ate": 266,
+   "anima": "sobe"
+  },
+  {
+   "lugar": "praca",
+   "tipo": "bola",
+   "segue": "eu",
+   "pos": [
+    0.4,
+    1.6,
+    -0.2
+   ],
+   "tam": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "cor": "#cfcfcf",
+   "de": 263,
+   "ate": 266,
+   "anima": "sobe"
+  }
+ ]
+}
