@@ -16,3 +16,5 @@ Regras fixas: narração pt-BR a partir do BLOCO DE NARRAÇÃO LIMPO; abertura "
 
 Máquina: 4 núcleos → ~2 quadros/s; um vídeo de 2 min ≈ 30-35 min de render. Só um render por vez (`motor/.lock`).
 Rede: precisa de `remotion.media` (navegador) e dos hosts do Hugging Face (modelos), já liberados no ambiente. Node usa o proxy com `NODE_USE_ENV_PROXY=1` (em `ferramentas/env.sh`).
+
+Limite de uso: se um agente parar por limite (5 h) ou reinício do processo, quando o limite voltar retome de onde parou — mande SendMessage ao mesmo agente (ou relance o videomaker apontando a pasta de trabalho existente), refaça só o passo interrompido (render cortado: renderize os quadros que faltam) e siga a fila. Nunca recomece do zero o que já está pronto.
