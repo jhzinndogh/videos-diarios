@@ -1,1 +1,11 @@
 2026-12-12 · Nessa cidade, um visor acima da cabeça mostra quantas pessoas estão pensando em você (visor de um dígito volta pro zero) [teste]
+2026-12-13 · Nessa cidade, toda mentira faz a pessoa encolher um palmo na hora (a vó que senta em três almofadas)
+2026-12-13 · Nessa cidade, cada elogio recebido vira um bloco empilhado no chapéu; só crítica sincera tira bloco (a torre de elogios)
+2026-12-13 · Nessa cidade, a lua gigante pisca uma vez por noite e quem estiver olhando some (a lua que pisca)
+2026-12-13 · Nessa cidade, toda casa põe um prato a mais no jantar pro convidado que ninguém vê (o prato a mais)
+2026-12-13 · Nessa cidade, quem guarda um segredo fica com uma nuvem cinza em cima da cabeça (a nuvem do meu pai)
+2026-12-13 · Nesse mundo, melhores amigos são ligados por um fio de luz que arrebenta a quinhentos quilômetros (o nó no fio de luz)
+2026-12-13 · Nessa cidade, quem cola na prova fica com a ponta do nariz azul (os narizes azuis)
+2026-12-13 · Nessa cidade, tudo que alguém perde aparece no chafariz da praça no domingo (o guarda-chuva amarelo)
+2026-12-13 · Nessa cidade, quanto mais curtidas você tem, mais alto você flutua (o bolo que subiu)
+2026-12-13 · Nessa cidade, quem reclama ganha aura vermelha e é atendido primeiro (a fila do sininho)
