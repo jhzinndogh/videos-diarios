@@ -74,7 +74,7 @@ export const faceTex = (skin: string, e: Expr, talk: boolean, blink: boolean) =>
 export type Look = {
   skin: string; shirt: string; pants: string; hair: string; hat: string; hat2?: string;
   hairStyle?: "short" | "pony" | "messy" | "bald" | "long" | "bun"; apron?: string; sash?: string; hatW?: number;
-  glasses?: string; cap?: string; beard?: string; tie?: string; skirt?: string;
+  glasses?: string; cap?: string; capBack?: boolean; beard?: string; tie?: string; skirt?: string;
 };
 export const HAT_H = 0.55;
 
@@ -130,7 +130,7 @@ export class Char {
     if (hs === "bun") box(this.head, 0.6, 0.6, 0.6, L.hair, 0, 1.6, -0.25, 0.035);
     if (L.glasses) { box(this.head, 1.32, 0.12, 0.08, L.glasses, 0, 0.82, 0.66, 0.02); [-0.3, 0.3].forEach((x) => box(this.head, 0.42, 0.34, 0.05, L.glasses, x, 0.72, 0.66, 0.025)); }
     if (L.beard) box(this.head, 1.3, 0.45, 0.2, L.beard, 0, 0.22, 0.6, 0.03);
-    if (L.cap) { box(this.head, 1.38, 0.4, 1.38, L.cap, 0, 1.42, 0, 0.035); box(this.head, 1.2, 0.1, 0.7, L.cap, 0, 1.27, 0.95, 0.03); }
+    if (L.cap) { box(this.head, 1.38, 0.4, 1.38, L.cap, 0, 1.42, 0, 0.035); box(this.head, 1.2, 0.1, 0.7, L.cap, 0, 1.27, L.capBack ? -0.95 : 0.95, 0.03); }
     if (L.tie) box(this.hips, 0.3, 1.4, 0.06, L.tie, 0, 3.2, 0.53, 0.02);
     if (L.skirt) box(this.hips, 2.15, 0.9, 1.15, L.skirt, 0, 1.6, 0, 0.04);
     // hat stack

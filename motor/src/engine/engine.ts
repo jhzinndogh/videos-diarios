@@ -67,7 +67,7 @@ const lookOf = (o: Record<string, any>, i: number): Look => {
   return {
     skin: o.pele ?? skins[i % skins.length], shirt: o.camisa ?? "#7d8a99", pants: o.calca ?? "#3d4352",
     hair: hairs[o.cabelo] ?? o.cabelo ?? "#3b2a20", hairStyle: est[o.estilo] ?? "short", hat: o.chapeu ?? "#a07c5b", hat2: o.chapeu2,
-    apron: o.avental, sash: o.faixa, glasses: o.oculos === true ? "#1e1e22" : o.oculos, cap: o.bone, beard: o.barba, tie: o.gravata, skirt: o.saia,
+    apron: o.avental, sash: o.faixa, glasses: o.oculos === true ? "#1e1e22" : o.oculos, cap: o.bone, capBack: o.bone_tras === true, beard: o.barba, tie: o.gravata, skirt: o.saia,
   };
 };
 
