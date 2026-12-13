@@ -7,7 +7,7 @@ Todo dia: 10 roteiros (2 por gênero) → 10 vídeos verticais 9:16 em 3D → en
 | `.claude/agents/roteirista.md` | escreve os 10 roteiros do dia em `roteiros/AAAA-MM-DD/` |
 | `.claude/agents/videomaker.md` | faz 1 vídeo por roteiro em `videos/AAAA-MM-DD/` |
 | `motor/` | projeto Remotion + three.js (visual da skill roblox-reels) dirigido por `plano.json`; formato em `motor/GUIA-PLANO.md` |
-| `ferramentas/` | `setup.sh`, `voz.py` (Kokoro pm_alex pt-BR + faster-whisper), `quadros.sh` (folha de conferência), `render.sh` (mix + render 3D + QA), `entregar.sh` (lista do dia; vídeos vão pelo app) |
+| `ferramentas/` | `setup.sh`, `voz.py` (Piper voz Faber pt-BR + faster-whisper), `quadros.sh` (folha de conferência), `render.sh` (mix + render 3D + QA), `entregar.sh` (lista do dia; vídeos vão pelo app) |
 | `trabalho/exemplo/` | plano completo e testado (vídeo de teste "o visor de um dígito") |
 | `historico/premissas.md` | premissas já usadas (o roteirista não repete) |
 | `ROTINA.md` | o que a tarefa agendada faz a cada dia |

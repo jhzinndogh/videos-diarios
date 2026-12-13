@@ -1,4 +1,4 @@
-# Narração pt-BR (Kokoro local, voz pm_alex) + tempos de cada palavra (faster-whisper, alinhado ao próprio texto).
+# Narração pt-BR (Piper, voz Faber pt_BR-faber-medium; ou Kokoro com --voz pm_alex) + tempos de cada palavra (faster-whisper, alinhado ao próprio texto).
 # Uso: python voz.py <narracao.txt> <pasta_saida> [--voz pm_alex] [--vel 1.12]
 # Saída: voz.wav (48 kHz, pausas aparadas), palavras.json [{i,w,line,s,e}], palavras.txt (índice, tempo, palavra), linhas.txt
 # Garante a duração do roteiro: 80-160 s (ajusta a velocidade dentro de 0.85-1.35 e refaz se precisar).
@@ -8,7 +8,7 @@ import numpy as np, soundfile as sf
 from scipy.signal import resample_poly
 
 ap = argparse.ArgumentParser(); ap.add_argument("txt"); ap.add_argument("out")
-ap.add_argument("--voz", default="pm_alex"); ap.add_argument("--vel", type=float, default=1.12)
+ap.add_argument("--voz", default="faber"); ap.add_argument("--vel", type=float, default=None)
 ap.add_argument("--min", type=float, default=82); ap.add_argument("--max", type=float, default=158)
 A = ap.parse_args(); os.makedirs(A.out, exist_ok=True)
 txt = open(A.txt, encoding="utf-8").read().strip()
@@ -16,13 +16,22 @@ txt = re.sub(r"\s+", " ", txt.replace("—", ", ").replace("–", ", "))
 lines = [s.strip() for s in re.split(r"(?<=[.!?…])\s+", txt) if s.strip()]
 open(f"{A.out}/linhas.txt", "w").write("\n".join(lines) + "\n")
 
-from kokoro import KPipeline
-pipe = KPipeline(lang_code="p", repo_id="hexgrad/Kokoro-82M")
-SR = 24000
+if A.voz == "faber":
+    from piper_tts import PiperVoice, SynthesisConfig
+    _m = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "modelos", "piper", "pt_BR-faber-medium.onnx")
+    _pv = PiperVoice.load(_m); SR = _pv.config.sample_rate
+    if A.vel is None: A.vel = 1.05
+    def say(l, vel):
+        return [c.audio_float_array.astype(np.float32) for c in _pv.synthesize(l, SynthesisConfig(length_scale=1.0 / vel))]
+else:
+    from kokoro import KPipeline
+    pipe = KPipeline(lang_code="p", repo_id="hexgrad/Kokoro-82M"); SR = 24000
+    if A.vel is None: A.vel = 1.12
+    def say(l, vel): return [np.asarray(a, dtype=np.float32) for _, _, a in pipe(l, voice=A.voz, speed=vel)]
 def synth(vel):
     ch = [np.zeros(int(SR * 0.08))]
     for l in lines:
-        for _, _, a in pipe(l, voice=A.voz, speed=vel): ch.append(np.asarray(a, dtype=np.float32))
+        ch += say(l, vel)
         ch.append(np.zeros(int(SR * (0.38 if l.endswith(("...", "…", "?")) else 0.16))))
     y = np.concatenate(ch); return y / max(1e-6, np.abs(y).max()) * 0.89
 def trimmed_len(y):

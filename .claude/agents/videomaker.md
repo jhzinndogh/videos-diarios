@@ -16,7 +16,7 @@ Todos os comandos rodam na raiz do sistema (a pasta que contém `motor/`, `ferra
 
 ## Regras do vídeo
 - Vertical 1080x1920, 30 fps.
-- Narração em **português do Brasil**, voz Kokoro `pm_alex` (pt-BR, local e grátis), feita a partir do **BLOCO DE NARRAÇÃO LIMPO**. Não reescreva o texto; só corrija algo que a voz leria errado (número em algarismo → por extenso).
+- Narração em **português do Brasil**, voz **Faber** (Piper `pt_BR-faber-medium`, padrão do `voz.py`; local e grátis), feita a partir do **BLOCO DE NARRAÇÃO LIMPO**. Não reescreva o texto; só corrija algo que a voz leria errado (número em algarismo → por extenso).
 - Abertura "Nesse mundo" / "Nessa cidade" (nunca "In this town").
 - Duração do roteiro: **1min20s a 2min40s**, mesmo que a skill mire 30-60 s. `voz.py` ajusta a velocidade dentro desse intervalo; se avisar que ficou fora, avise no relatório.
 - **Poucas legendas**: nada de legenda palavra por palavra. Só os `[TEXTO NA TELA]` do roteiro, nos momentos importantes, **20 s ou mais entre eles** (o motor descarta os que vierem antes).
