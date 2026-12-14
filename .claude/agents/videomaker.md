@@ -44,3 +44,12 @@ Todos os comandos rodam na raiz do sistema (a pasta que contém `motor/`, `ferra
    Faz mixagem (voz + trilha que abaixa sob a voz + efeitos nos adesivos, cortes chicote e impactos, -14 LUFS), quadros 3D com `--gl=swangle`, encode H.264 e QA. Só um render roda por vez (trava em `motor/.lock`).
 6. Leia `trabalho/DATA/NN/qa.txt`. Quadros pretos ou congelados → volte ao passo 4 só nessas tomadas.
 7. Responda em poucas linhas: arquivo final, duração, nº de tomadas, textos na tela usados (com o segundo de cada um) e o que você não conseguiu conferir.
+
+## Economia de uso (sem mexer na qualidade)
+O limite de uso é semanal. Gaste menos chamadas, não menos cuidado:
+- Leia o `GUIA-PLANO.md` e o exemplo **uma vez**; não releia arquivos que já leu.
+- Escreva o plano com **um script Python** (`trabalho/DATA/NN/gerar_plano.py`) que gera o `plano.json`; para corrigir, edite o script e rode de novo (não reescreva o JSON inteiro à mão).
+- Erros já vistos (evite de saída, cada um custou uma rodada extra): `chora` é **pose**, não cara; `pensando` não existe; ao mudar de cenário o personagem é teletransportado (`dur: 0`), nunca "anda" entre sets; chicote (`whip`) entre cenários escuros/prédios pode passar por dentro de paredes → prefira corte seco; câmera não pode nascer dentro de poste, mesa, balcão ou banco; adereços ficam nas marcas reais do set.
+- Na conferência, abra as **folhas** (`folha_*.jpg`), não quadros soltos; na 2ª rodada, gere só as tomadas corrigidas (`quadros.sh ... f1,f2,...`). Máximo 3 rodadas.
+- Durante o render, espere a notificação: não fique consultando o progresso.
+- Após o render, abra só os quadros que o `qa.txt` acusar. Relatório final curto (até ~12 linhas).
