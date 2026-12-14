@@ -15,6 +15,9 @@ def ld(p):
     y, _ = sf.read(tmp, always_2d=True); os.remove(tmp); return y
 voice = ld(voz_p)[:, 0]; v = np.zeros(N); v[:min(N, len(voice))] = voice[:N]
 bgm = ld(f"{AUD}/numbers-bgm.mp3"); reps = int(np.ceil(N / len(bgm))) + 1; m = np.tile(bgm, (reps, 1))[:N]
+# música de fundo só até 58 s (direitos autorais: máx. 1 min) — fade de 1,5 s terminando em 58 s
+BGM_FIM = 58.0; _e = min(N, int(BGM_FIM * SR)); _f = int(1.5 * SR)
+m[_e:] = 0; m[max(0, _e - _f):_e] *= np.linspace(1, 0, _e - max(0, _e - _f))[:, None]
 t = lambda d: np.arange(int(d * SR)) / SR
 def env(n, a=0.004, d=0.12): x = np.arange(n) / SR; return np.minimum(1, x / a) * np.exp(-x / d)
 def pop(): x = t(0.16); f = 900 * np.exp(-x * 9) + 380; return np.sin(2*np.pi*np.cumsum(f)/SR) * env(len(x), 0.002, 0.05)

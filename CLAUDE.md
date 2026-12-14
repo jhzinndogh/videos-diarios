@@ -12,7 +12,7 @@ Todo dia: 10 roteiros (2 por gênero) → 10 vídeos verticais 9:16 em 3D → en
 | `historico/premissas.md` | premissas já usadas (o roteirista não repete) |
 | `ROTINA.md` | o que a tarefa agendada faz a cada dia |
 
-Regras fixas: narração pt-BR a partir do BLOCO DE NARRAÇÃO LIMPO; abertura "Nesse mundo / Nessa cidade"; 1min20s a 2min40s; poucos textos na tela, ≥ 20 s entre eles; render 3D sempre (se o navegador do Remotion não baixar, parar e avisar; nunca trocar para 2D).
+Regras fixas: narração pt-BR a partir do BLOCO DE NARRAÇÃO LIMPO; abertura "Nesse mundo / Nessa cidade"; 1min20s a 2min40s; poucos textos na tela, ≥ 20 s entre eles; música de fundo só até 58 s (direitos autorais, `mixar.py` já corta); render 3D sempre (se o navegador do Remotion não baixar, parar e avisar; nunca trocar para 2D).
 
 Máquina: 4 núcleos → ~2 quadros/s; um vídeo de 2 min ≈ 30-35 min de render. Só um render por vez (`motor/.lock`).
 Rede: precisa de `remotion.media` (navegador) e dos hosts do Hugging Face (modelos), já liberados no ambiente. Node usa o proxy com `NODE_USE_ENV_PROXY=1` (em `ferramentas/env.sh`).
