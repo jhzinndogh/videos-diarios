@@ -1,0 +1,11 @@
+# Vídeos de 2026-12-16
+- 01 — A neve do tio do pavê · Comédia Absurda / Exagero · 2:18
+- 02 — O último pedaço · Comédia Absurda / Exagero · 2:20
+- 03 — O número na nuca · Suspense / Terror Urbano · 2:12
+- 04 — A caneca virada pra janela · Suspense / Terror Cósmico · 2:06
+- 05 — O ônibus do meu vô · Emocionante / Família · 2:06
+- 06 — A bola que volta cheia · Emocionante / Amizade · FALTOU (sem vídeo)
+- 07 — A orelha da fofoca · Mistério Escolar / Cotidiano · FALTOU (sem vídeo)
+- 08 — As bolinhas roxas · Mistério Cotidiano · FALTOU (sem vídeo)
+- 09 — A fita da escola · Ironia / Sátira Social · FALTOU (sem vídeo)
+- 10 — As placas da tia Neide · Ironia / Sátira Social · FALTOU (sem vídeo)
