@@ -52,6 +52,7 @@ O estado **fica** até mudar. Campos:
 - `fala`: segundos de boca mexendo a partir daquele momento (só em falas citadas)
 - `mao`: `celular livro pao xicara carta bola chave caixa flor microfone lanterna prato` ou `null`
 - **A REGRA VISÍVEL** (o que faz a história se entender sem som):
+  - `nuca`: número pequeno desenhado na nuca (`"1"`, `"7"`), `null` tira. Gira com a cabeça; o cabelo `longo` esconde, `curto`/`coque`/`careca` mostram (`rabo` cobre em parte). Para ver: câmera manual atrás da cabeça (pessoa em pé com `olha: 0` em `[x,z]`: `cam p [x+0.3, 4.45, z-2.3]`, `l [x, 4.15, z-0.6]`, fov ~34)
   - `numero`: texto curto num visor verde acima da cabeça (`"0"`, `"312"`, `"7h"`, `"R$5"`), `null` para tirar
   - `blocos`: n blocos empilhados no chapéu (até 30)
   - `brilho`: aura colorida (hex) ou `null`
