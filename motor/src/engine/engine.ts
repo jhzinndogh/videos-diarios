@@ -28,7 +28,7 @@ type Tomada = {
 type Evento = Estado & { palavra: number; ator: string };
 type Objeto = {
   lugar: string; tipo?: string; pos: V; tam?: V; cor?: string; texto?: string; de?: number; ate?: number;
-  gira?: boolean; brilho?: number; anima?: string; segue?: string; rot?: number;
+  gira?: boolean; brilho?: number; anima?: string; segue?: string; rot?: number; queda?: number;
 };
 export type Plano = {
   titulo?: string; genero?: string;
@@ -347,6 +347,7 @@ export class Engine {
       if (o.anima === "pulsa") k = 1 + Math.sin(f * 0.25) * 0.08;
       if (o.anima === "cai" && de >= 0) p = [p[0], p[1] + Math.max(0, 24 - 0.5 * 0.35 * t * t), p[2]];
       if (o.anima === "sobe") p = [p[0], p[1] + Math.max(0, t) * 0.05, p[2]];
+      if (o.anima === "neve") { const ph = Math.abs(Math.sin(o.pos[0] * 12.9898 + o.pos[2] * 78.233 + o.pos[1] * 3.7) * 43758.5453) % 1, H = o.queda ?? 6, sp = 0.045 + ph * 0.03; p = [p[0] + Math.sin(f * 0.06 + ph * 6.28) * 0.35, p[1] - ((f * sp + ph * H) % H), p[2] + Math.cos(f * 0.05 + ph * 9) * 0.2]; }
       if (o.anima === "flutua") p = [p[0], p[1] + Math.sin(f * 0.07) * 0.5, p[2]];
       g.position.set(p[0] - s.o[0], p[1] - s.o[1], p[2] - s.o[2]); g.scale.setScalar(k);
       if (o.gira) g.rotation.y = (o.rot ?? 0) + f * 0.03;

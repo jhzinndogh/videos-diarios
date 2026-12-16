@@ -75,7 +75,7 @@ Quem fica entre a câmera e o foco some sozinho naquele quadro.
 ## Adesivos, textos e objetos
 - `adesivos`: palavra curta que pula no ar na palavra exata (`"+1"`, `"0"`, `"???"`, `"!!!"`, `"BIP!"`), `em`: ator ou `[x,y,z]` + `lugar`. Um por momento, sem emoji.
 - `textos` = **[TEXTO NA TELA] do roteiro**: poucos, só nos momentos importantes, **20 s ou mais entre eles** (o motor descarta os que vierem antes). Até ~25 caracteres.
-- `objetos`: `tipo` `caixa|placa|bola|cilindro|cone`, `pos` [x,y,z] (y = altura do centro), `tam` [l,a,p], `cor`, `texto` (placa e caixa), `de`/`ate` (índices de palavra), `anima` `cai|cresce|pulsa|sobe|flutua`, `gira`, `brilho` (0-1), `rot` (rad), `segue` (ator: `pos` vira deslocamento acima da cabeça; bom para fumaça, coroa, nuvem).
+- `objetos`: `tipo` `caixa|placa|bola|cilindro|cone`, `pos` [x,y,z] (y = altura do centro), `tam` [l,a,p], `cor`, `texto` (placa e caixa), `de`/`ate` (índices de palavra), `anima` `cai|cresce|pulsa|sobe|flutua|neve` (`neve`: floco cai em loop de `pos` até `queda` unidades abaixo, padrão 6; use bolas pequenas com `segue` para nevar só sobre alguém), `gira`, `brilho` (0-1), `rot` (rad), `segue` (ator: `pos` vira deslocamento acima da cabeça; bom para fumaça, coroa, nuvem).
 
 ## Erros que já aconteceram (confira na folha de quadros)
 - Câmera dentro de banco, parede ou gente: tela de uma cor só. Troque `plano`/`lado` ou use `cam`.
