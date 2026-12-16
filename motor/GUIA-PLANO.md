@@ -56,6 +56,7 @@ O estado **fica** até mudar. Campos:
   - `numero`: texto curto num visor verde acima da cabeça (`"0"`, `"312"`, `"7h"`, `"R$5"`), `null` para tirar
   - `blocos`: n blocos empilhados no chapéu (até 30)
   - `brilho`: aura colorida (hex) ou `null`
+  - `chapeu`: troca a cor dos blocos do chapéu a partir daquele momento (hex; `null` volta à cor do elenco). Precisa de `blocos` ≥ 1 para aparecer
   - `escala`: tamanho (0.5 = metade, 2 = gigante)
   - `flutua`: altura em unidades (flutuando com balanço)
   - `visivel: false` some

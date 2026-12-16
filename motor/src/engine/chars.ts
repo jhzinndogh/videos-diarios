@@ -157,6 +157,14 @@ export class Char {
       b.position.z = wob * 0.5 * Math.cos(t * 0.11 + i * 0.12) * h * h;
     });
   }
+  /** recolor the hat stack (state `chapeu`); materials are cached, so this just swaps references */
+  hatColor = "";
+  setHatColor(hex: string) {
+    if (hex === this.hatColor) return;
+    this.hatColor = hex;
+    const alt = hex === this.look.hat && this.look.hat2 ? this.look.hat2 : shade(hex, 0.86);
+    this.blocks.forEach((b, i) => { b.material = toon(i % 2 ? alt : hex); });
+  }
   hatTop(n: number) {
     const v = new THREE.Vector3(0, this.hat.position.y + n * HAT_H + 0.4, 0);
     return this.head.localToWorld(v);

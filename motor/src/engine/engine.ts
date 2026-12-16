@@ -17,7 +17,7 @@ export const TOTAL = Math.ceil(((PAL.length ? PAL[PAL.length - 1].e : 5) + 1.4) 
 // ---------------- tipos do plano ----------------
 type Estado = {
   lugar?: string; pos?: string | [number, number]; dur?: number; olha?: string | number;
-  cara?: string; pose?: string; fala?: number; numero?: string | null; nuca?: string | null; blocos?: number; brilho?: string | null;
+  cara?: string; pose?: string; fala?: number; numero?: string | null; nuca?: string | null; blocos?: number; brilho?: string | null; chapeu?: string | null;
   escala?: number; flutua?: number; mao?: string | null; visivel?: boolean; sentado?: boolean;
 };
 type Tomada = {
@@ -306,6 +306,7 @@ export class Engine {
       const ex = cara(st.cara);
       c.setFace(ex, talk, ex !== "sleepy" && ex !== "wink" && blinkAt(f, i * 0.37));
       if (!sentado && !walking) c.hips.position.y += Math.sin(f * 0.09 + i) * 0.03;
+      c.setHatColor(st.chapeu ?? c.look.hat);
       c.setHat(st.blocos ?? 0, f - (st.posAt ?? 0) < 6 ? 99 : 99, (st.blocos ?? 0) > 8 ? 0.08 : 0, f);
       // mão
       Object.entries(this.props[id]).forEach(([k, g]) => (g.visible = st.mao === k));
