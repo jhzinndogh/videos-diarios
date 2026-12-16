@@ -17,7 +17,7 @@ export const TOTAL = Math.ceil(((PAL.length ? PAL[PAL.length - 1].e : 5) + 1.4) 
 // ---------------- tipos do plano ----------------
 type Estado = {
   lugar?: string; pos?: string | [number, number]; dur?: number; olha?: string | number;
-  cara?: string; pose?: string; fala?: number; numero?: string | null; blocos?: number; brilho?: string | null;
+  cara?: string; pose?: string; fala?: number; numero?: string | null; nuca?: string | null; blocos?: number; brilho?: string | null;
   escala?: number; flutua?: number; mao?: string | null; visivel?: boolean; sentado?: boolean;
 };
 type Tomada = {
@@ -98,6 +98,17 @@ const visor = (txt: string) => {
   return visorTex.get(txt)!;
 };
 
+// número pequeno desenhado na nuca (fica embaixo do cabelo comprido; aparece com cabelo curto/careca)
+const nucaTex = new Map<string, THREE.Texture>();
+const nucaMap = (txt: string) => {
+  if (!nucaTex.has(txt)) nucaTex.set(txt, canvasTex(256, 256, (g) => {
+    g.clearRect(0, 0, 256, 256);
+    g.fillStyle = INK; g.font = `900 ${txt.length > 2 ? 120 : 200}px "DejaVu Sans", sans-serif`;
+    g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(txt, 128, 140);
+  }));
+  return nucaTex.get(txt)!;
+};
+
 // ---------------- linha do tempo por personagem ----------------
 type Track = { f: number; e: Estado }[];
 const lerp3 = (a: V, b: V, t: number): V => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
@@ -115,6 +126,7 @@ export class Engine {
   cast: Record<string, Char> = {};
   aura: Record<string, THREE.Mesh> = {};
   badge: Record<string, THREE.Sprite> = {};
+  nucaM: Record<string, THREE.Mesh> = {};
   props: Record<string, Record<string, THREE.Group>> = {};
   tracks: Record<string, Track> = {};
   extras: { c: Char; set: string; m: Mark; seed: number; num?: string; hat: number; sc: number; fl: boolean }[] = [];
@@ -152,6 +164,8 @@ export class Engine {
       const au = new THREE.Mesh(new THREE.BoxGeometry(3.1, 6.6, 1.9), new THREE.MeshBasicMaterial({ color: "#ffffff", transparent: true, opacity: 0.28, depthWrite: false, blending: THREE.AdditiveBlending }));
       au.position.y = 2.9; c.root.add(au); au.visible = false; this.aura[id] = au;
       const b = new THREE.Sprite(new THREE.SpriteMaterial({ map: visor("0"), transparent: true })); b.visible = false; R.add(b); this.badge[id] = b;
+      const nm = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.4), new THREE.MeshBasicMaterial({ map: nucaMap("1"), transparent: true, depthWrite: false }));
+      nm.position.set(0, 0.2, -0.645); nm.rotation.y = Math.PI; nm.visible = false; c.head.add(nm); this.nucaM[id] = nm;
       this.props[id] = {};
       for (const [k, fn] of Object.entries(PROPS)) { const g = new THREE.Group(); fn(g); g.visible = false; c.prop.add(g); this.props[id][k] = g; }
       this.tracks[id] = [];
@@ -259,6 +273,7 @@ export class Engine {
       const st = this.stateAt(id, f);
       const vis = st.lugar === shot.lugar && st.visivel !== false;
       c.root.visible = vis; this.badge[id].visible = false;
+      { const nm = this.nucaM[id]; nm.visible = vis && st.nuca != null && st.nuca !== ""; if (nm.visible) (nm.material as THREE.MeshBasicMaterial).map = nucaMap(String(st.nuca)); }
       if (!vis) { c.root.position.set(O[0] + 900, -50, 0); return; }
       here.push(id);
       const m = this.markPos(set, st.pos, i);
