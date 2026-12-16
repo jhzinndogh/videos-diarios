@@ -1,0 +1,34 @@
+# 01 — O pai que virou cômoda
+**Premissa:** Nessa cidade, quem bate o dedinho na quina de um móvel troca de corpo com o móvel por um dia. · **Gênero:** Comédia Absurda / Exagero · **Final:** C (comédia cíclica)
+**Detalhe plantado:** o pai perdeu onze entrevistas de emprego porque não para de falar; fala até com a geladeira (0:41) → **Colheita:** na entrevista vai o corpo do pai com a cabeça da cômoda: fica calado, firme, só range. O chefe contrata o candidato mais sólido que já viu. Agora o pai chuta a cômoda toda segunda.
+
+## 2. ROTEIRO DE PRODUÇÃO
+| Tempo | Câmera & Visual | Narração |
+|---|---|---|
+| 0:00 | [PLANO MÉDIO] quarto; homem de pijama bate o dedinho na quina da cômoda, faísca de dor | Nessa cidade, quem bate o dedinho na quina de um móvel troca de corpo com ele. |
+| 0:06 | [ZOOM-IN] o homem congela com cara de madeira; a cômoda se levanta em perninhas e boceja · [TEXTO NA TELA] "POR UM DIA INTEIRO" | Por um dia inteiro. E foi assim que meu pai foi numa entrevista de emprego com cabeça de cômoda. |
+| 0:13 | [PLANO MÉDIO] padaria; o balcão de vidro atende clientes de avental, enquanto o Seu Hélio, de pé, tem o pão exposto na barriga | Na padaria, o Seu Hélio bateu no balcão. O balcão atendeu o dia todo. E vendeu mais que ele. |
+| 0:20 | [WHIP PAN] sala; Dona Odete parada de quatro, com toalhinha de crochê nas costas; a mesa no sofá vendo novela e chorando | A Dona Odete bateu na mesa da cozinha. Passou a tarde servindo café. A mesa passou a tarde vendo novela. |
+| 0:28 | [PLANO MÉDIO] praça; um sofá de faixa no peito recebendo aplausos; o síndico deitado na grama como almofada | E o síndico do meu prédio bateu no sofá. O sofá foi reeleito síndico. Por unanimidade. |
+| 0:34 | [PLANO MÉDIO] sala de jantar; menino Martim e o pai Seu Valdemar à mesa; o pai gesticula sem parar | Eu sou o Martim. Esse é o meu pai, o Seu Valdemar. Ele tá desempregado faz oito meses. |
+| 0:41 | [CLOSE-UP] o pai conversando com a geladeira aberta; balõezinhos de fala saindo sem parar | Ele perdeu onze entrevistas. Todas pelo mesmo motivo. Ele não para de falar. Fala até com a geladeira. |
+| 0:48 | [PLANO MÉDIO] a mãe mostrando um papel com logotipo de empresa grande | Mas segunda era a entrevista dos sonhos. Gerente de loja de móveis. Às nove da manhã. |
+| 0:54 | [PLANO MÉDIO] quarto de manhã; o pai treinando no espelho, andando de costas | Meu pai treinou a semana inteira. Treinou no banho. Treinou dormindo. |
+| 0:58 | [CLOSE-UP] o dedinho do pé indo em câmera lenta na quina da cômoda | Às oito e quinze, ele foi pegar a gravata. Na gaveta de baixo. Da cômoda. |
+| 1:04 | [WHIP PAN] o pai virando madeira; a cômoda de pé, olhando as próprias perninhas | POC. Meu pai virou cômoda. E a cômoda virou meu pai. |
+| 1:08 | [PLANO MÉDIO] a cômoda pulando no lugar, aflita, gavetas abrindo e fechando · [TEXTO NA TELA] "FALTAM 45 MINUTOS" | A cômoda pulava pelo quarto. As gavetas abriam e fechavam. Era o meu pai desesperado. |
+| 1:14 | [PLANO MÉDIO] a mãe tentando enfiar a cômoda pela porta; ela entala | Minha mãe tentou levar a cômoda pra entrevista. Ela não passou na porta. |
+| 1:19 | [CLOSE-UP] o corpo do pai parado no meio do quarto, olhar vazio, imóvel | Aí sobrou a outra opção. O corpo do meu pai. Com a cabeça da cômoda. |
+| 1:25 | [PLANO MÉDIO] Martim e a mãe vestindo terno no pai duro como tábua | A gente vestiu ele. Penteou. Colocou no ônibus. Ele não piscava. |
+| 1:29 | [PLANO MÉDIO] escritório; o chefe de óculos fazendo perguntas; o pai sentado reto, calado | Na entrevista, o chefe perguntou: Fale um pouco de você. Meu pai ficou em silêncio. |
+| 1:35 | [CLOSE-UP] o chefe suando, o pai imóvel, encarando | O chefe perguntou do salário. Silêncio. Perguntou dos defeitos. Silêncio. |
+| 1:39 | [PLANO MÉDIO] o chefe se apoia no ombro do pai; ouve-se um nheeeec de madeira | Aí o chefe encostou nele. E meu pai fez nheeec. Igual gaveta velha. |
+| 1:44 | [ZOOM-IN] o chefe emocionado, estendendo a mão | O chefe levantou e disse: Em vinte anos, é o candidato mais sólido que eu já vi. |
+| 1:50 | [PLANO MÉDIO] em casa; a cômoda com crachá de funcionário colado na frente, pulando de alegria | Meu pai foi contratado. Quer dizer, o corpo dele. A cômoda ficou em casa, gritando de alegria pelas gavetas. |
+| 1:58 | [PLANO ABERTO] escritório; o pai de terno conversando com todo mundo sem parar · [TEXTO NA TELA] "GERENTE DO MÊS" | No dia seguinte, ele voltou ao normal. E foi trabalhar falando. Falando muito. |
+| 2:03 | [CLOSE-UP] o chefe olhando desconfiado para o pai tagarela | O chefe estranhou. Mas meu pai descobriu o segredo. |
+| 2:06 | [PLANO MÉDIO] quarto de manhã; o pai de terno toma distância e chuta a quina da cômoda, sorrindo | Hoje, toda segunda, antes de uma reunião importante, meu pai chuta a cômoda. |
+| 2:11 | [CLOSE-UP] a cômoda de terno saindo pela porta com pasta; o pai de madeira acenando | E a cômoda já foi promovida duas vezes. |
+
+## 3. BLOCO DE NARRAÇÃO LIMPO
+Nessa cidade, quem bate o dedinho na quina de um móvel troca de corpo com ele. Por um dia inteiro. E foi assim que meu pai foi numa entrevista de emprego com cabeça de cômoda. Na padaria, o Seu Hélio bateu no balcão. O balcão atendeu o dia todo. E vendeu mais que ele. A Dona Odete bateu na mesa da cozinha. Passou a tarde servindo café. A mesa passou a tarde vendo novela. E o síndico do meu prédio bateu no sofá. O sofá foi reeleito síndico. Por unanimidade. Eu sou o Martim. Esse é o meu pai, o Seu Valdemar. Ele tá desempregado faz oito meses. Ele perdeu onze entrevistas. Todas pelo mesmo motivo. Ele não para de falar. Fala até com a geladeira. Mas segunda era a entrevista dos sonhos. Gerente de loja de móveis. Às nove da manhã. Meu pai treinou a semana inteira. Treinou no banho. Treinou dormindo. Às oito e quinze, ele foi pegar a gravata. Na gaveta de baixo. Da cômoda. POC. Meu pai virou cômoda. E a cômoda virou meu pai. A cômoda pulava pelo quarto. As gavetas abriam e fechavam. Era o meu pai desesperado. Minha mãe tentou levar a cômoda pra entrevista. Ela não passou na porta. Aí sobrou a outra opção. O corpo do meu pai. Com a cabeça da cômoda. A gente vestiu ele. Penteou. Colocou no ônibus. Ele não piscava. Na entrevista, o chefe perguntou: Fale um pouco de você. Meu pai ficou em silêncio. O chefe perguntou do salário. Silêncio. Perguntou dos defeitos. Silêncio. Aí o chefe encostou nele. E meu pai fez nheeec. Igual gaveta velha. O chefe levantou e disse: Em vinte anos, é o candidato mais sólido que eu já vi. Meu pai foi contratado. Quer dizer, o corpo dele. A cômoda ficou em casa, gritando de alegria pelas gavetas. No dia seguinte, ele voltou ao normal. E foi trabalhar falando. Falando muito. O chefe estranhou. Mas meu pai descobriu o segredo. Hoje, toda segunda, antes de uma reunião importante, meu pai chuta a cômoda. E a cômoda já foi promovida duas vezes.

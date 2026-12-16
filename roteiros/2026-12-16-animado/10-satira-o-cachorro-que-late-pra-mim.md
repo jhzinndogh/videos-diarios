@@ -1,0 +1,32 @@
+# 10 — O cachorro que late pra mim
+**Premissa:** Nessa cidade, quem passa mais de uma hora por dia no celular vai ficando transparente. · **Gênero:** Ironia / Sátira Social · **Final:** D (cliffhanger / gancho de loop)
+**Detalhe plantado:** faz uma semana que o Bolota, o cachorro da casa, late pro Gabriel como se ele fosse visita (0:45) → **Colheita:** na ceia, o Gabriel critica a família viciada em celular, mas ninguém responde, ninguém serve o prato dele: o transparente é ele. O cachorro late porque só sente o cheiro. E a pergunta final vira pro espectador, que está vendo isso no celular.
+
+## 2. ROTEIRO DE PRODUÇÃO
+| Tempo | Câmera & Visual | Narração |
+|---|---|---|
+| 0:00 | [PLANO MÉDIO] rua com ponto de ônibus; uma moça olhando o celular fica meio transparente, dá pra ver o poste através dela | Nessa cidade, quem passa mais de uma hora por dia no celular vai ficando transparente. |
+| 0:05 | [CLOSE-UP] mesa de ceia de Natal; cadeiras com só celulares flutuando em cima | E no Natal lá de casa, metade da família virou só um celular flutuando na cadeira. |
+| 0:11 | [PLANO MÉDIO] dentro do ônibus; o cobrador cobrando passagem de um celular flutuando no banco | No ônibus, o cobrador já cobra passagem de celular flutuando. Ele nem pergunta mais de quem é. |
+| 0:18 | [WHIP PAN] escola; um menino transparente colando na prova, a professora não vê | Na escola, o Pedrinho ficou tão transparente que cola na prova na frente da professora. |
+| 0:24 | [PLANO MÉDIO] praça; uma influenciadora reduzida a um anel de luz e um sorriso flutuando | E a influenciadora mais famosa da cidade hoje é só um anel de luz. E um sorriso. Ela tem três milhões de seguidores. Ninguém sabe se ela ainda existe. |
+| 0:35 | [PLANO MÉDIO] sala de jantar; Gabriel, adolescente, de braços cruzados, olhando a família | Eu sou o Gabriel. E eu sou o único lá de casa que ainda é sólido. |
+| 0:41 | [CLOSE-UP] Gabriel com o celular na mão, digitando rápido · [TEXTO NA TELA] "EU USO PRA ESTUDAR" | Tá, eu uso celular. Mas eu uso pra estudar. É diferente. |
+| 0:45 | [PLANO MÉDIO] o cachorro Bolota latindo pro Gabriel na porta da sala, pelo em pé | E tem uma coisa esquisita. Faz uma semana que o Bolota, o nosso cachorro, late pra mim. Como se eu fosse visita. |
+| 0:54 | [CLOSE-UP] Gabriel dando ração; o cachorro cheirando o ar, confuso | Eu dou ração, ele late. Eu chamo, ele late. Acho que ele tá ficando velho. |
+| 1:00 | [PLANO ABERTO] sala de jantar enfeitada; ceia de Natal; família à mesa, todos meio transparentes, olhando celular | Aí chegou a ceia de Natal. A família inteira na mesa. E todo mundo no celular. |
+| 1:06 | [PLANO MÉDIO] o tio Valdemar transparente até o pescoço, só o bigode e o celular visíveis | O tio Valdemar já tava transparente até o pescoço. Só dava pra ver o bigode. |
+| 1:11 | [CLOSE-UP] a vó Odete mandando áudio de bom dia, a mão sumindo | A vó Odete mandando áudio de bom dia. Às dez da noite. A mão dela já tinha sumido. |
+| 1:18 | [PLANO MÉDIO] Gabriel de pé, batendo o garfo na taça | Eu levantei. Bati o garfo na taça. E fiz um discurso. |
+| 1:23 | [CLOSE-UP] Gabriel discursando, dedo em riste · [TEXTO NA TELA] "LARGA ESSE CELULAR" | Eu disse: Olha pra vocês. A gente nem se vê mais. Larga esse celular. |
+| 1:28 | [PLANO MÉDIO] ninguém reage; a família continua no celular | Ninguém respondeu. Ninguém nem levantou a cabeça. |
+| 1:31 | [PLANO MÉDIO] a mãe servindo o peru em todos os pratos, pulando o prato do Gabriel | Minha mãe serviu o peru. Serviu o tio. Serviu a vó. Pulou o meu prato. |
+| 1:36 | [CLOSE-UP] a cadeira do Gabriel; a toalha aparecendo através da mão dele | Eu fui reclamar. E vi a toalha da mesa. Através da minha mão. |
+| 1:41 | [ZOOM-IN] Gabriel olhando os próprios braços; dá pra ver a árvore de Natal através do peito | Eu tava transparente. Inteiro. Dava pra ver a árvore de Natal pelo meu peito. |
+| 1:47 | [PLANO MÉDIO] o Bolota latindo pro nada, onde o Gabriel está | O Bolota não latia pra visita. Latia pro cheiro. Ele não me via fazia uma semana. |
+| 1:53 | [CLOSE-UP] o celular do Gabriel na mão invisível, tela mostrando: tempo de uso, nove horas · [TEXTO NA TELA] "NOVE HORAS POR DIA" | Eu olhei o meu tempo de tela. Nove horas por dia. Estudando, claro. |
+| 1:58 | [PLANO MÉDIO] a família, ainda transparente, mas todos rindo de um vídeo do Bolota latindo pro nada | E sabe o que a família tava vendo no celular? Um vídeo do Bolota latindo pro nada. Com quinhentas mil curtidas. |
+| 2:06 | [ZOOM-IN] a tela do celular mostrando este próprio vídeo, em loop; a câmera se aproxima da mão do espectador | Igual você agora. Faz quanto tempo que você tá nesse celular? Olha pra sua mão. |
+
+## 3. BLOCO DE NARRAÇÃO LIMPO
+Nessa cidade, quem passa mais de uma hora por dia no celular vai ficando transparente. E no Natal lá de casa, metade da família virou só um celular flutuando na cadeira. No ônibus, o cobrador já cobra passagem de celular flutuando. Ele nem pergunta mais de quem é. Na escola, o Pedrinho ficou tão transparente que cola na prova na frente da professora. E a influenciadora mais famosa da cidade hoje é só um anel de luz. E um sorriso. Ela tem três milhões de seguidores. Ninguém sabe se ela ainda existe. Eu sou o Gabriel. E eu sou o único lá de casa que ainda é sólido. Tá, eu uso celular. Mas eu uso pra estudar. É diferente. E tem uma coisa esquisita. Faz uma semana que o Bolota, o nosso cachorro, late pra mim. Como se eu fosse visita. Eu dou ração, ele late. Eu chamo, ele late. Acho que ele tá ficando velho. Aí chegou a ceia de Natal. A família inteira na mesa. E todo mundo no celular. O tio Valdemar já tava transparente até o pescoço. Só dava pra ver o bigode. A vó Odete mandando áudio de bom dia. Às dez da noite. A mão dela já tinha sumido. Eu levantei. Bati o garfo na taça. E fiz um discurso. Eu disse: Olha pra vocês. A gente nem se vê mais. Larga esse celular. Ninguém respondeu. Ninguém nem levantou a cabeça. Minha mãe serviu o peru. Serviu o tio. Serviu a vó. Pulou o meu prato. Eu fui reclamar. E vi a toalha da mesa. Através da minha mão. Eu tava transparente. Inteiro. Dava pra ver a árvore de Natal pelo meu peito. O Bolota não latia pra visita. Latia pro cheiro. Ele não me via fazia uma semana. Eu olhei o meu tempo de tela. Nove horas por dia. Estudando, claro. E sabe o que a família tava vendo no celular? Um vídeo do Bolota latindo pro nada. Com quinhentas mil curtidas. Igual você agora. Faz quanto tempo que você tá nesse celular? Olha pra sua mão.

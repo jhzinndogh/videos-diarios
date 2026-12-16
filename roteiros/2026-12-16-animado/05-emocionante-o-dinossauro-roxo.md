@@ -1,0 +1,34 @@
+# 05 — O dinossauro roxo
+**Premissa:** Nessa cidade, no dia em que você faz dezoito anos, a sua roupa ganha sozinha a estampa do que você mais ama. · **Gênero:** Emocionante / Família (com humor) · **Final:** B (final emocionante, com negação seca)
+**Detalhe plantado:** uma semana antes do aniversário, a Bia, que só chama o Theo de lagartixa, roubou da geladeira o desenho dele de dinossauro roxo, o jeito que ele sempre se desenha (1:06) → **Colheita:** ao meio-dia, a camiseta da Bia se enche de dinossauros roxos tortos, com a assinatura Theo, sete anos. O que ela mais ama é o irmão. Ela diz que só gostou do roxo.
+
+## 2. ROTEIRO DE PRODUÇÃO
+| Tempo | Câmera & Visual | Narração |
+|---|---|---|
+| 0:00 | [PLANO MÉDIO] quarto; uma garota de camiseta branca; à meia-noite a camiseta se enche de estampas coloridas, PLIM | Nessa cidade, quando você faz dezoito anos, a sua roupa ganha sozinha a estampa do que você mais ama. |
+| 0:07 | [CLOSE-UP] menino de óculos com cara de aposta, segurando um cofrinho | E na rua inteira tinha aposta sobre a estampa da minha irmã. |
+| 0:11 | [PLANO MÉDIO] padaria; Seu Hélio de camisa estampada de sonho de padaria, com creme | O Seu Hélio, da padaria, anda de camisa estampada de sonho. Com recheio e tudo. |
+| 0:17 | [WHIP PAN] sala; Dona Odete de vestido estampado de controle remoto, sentada no sofá | A Dona Odete tem vestido de controle remoto. Ninguém na casa dela vê outro canal. |
+| 0:23 | [PLANO MÉDIO] Zeca de camisa estampada com o escudo do time da cidade, perdendo no placar estampado | O Zeca usa a camisa do time da cidade. A estampa vem até com o placar. Sempre perdendo. |
+| 0:30 | [PLANO MÉDIO] o dentista de jaleco estampado de notas de dinheiro | O dentista anda estampado de dinheiro. Ele jura que ama o sorriso das pessoas. |
+| 0:35 | [CLOSE-UP] o técnico do time de futebol da cidade, de camisa do time adversário, envergonhado | E o técnico do nosso time anda de camisa do time adversário. Ainda não foi demitido. Mas tá perto. |
+| 0:43 | [PLANO MÉDIO] sala de jantar; Theo pequeno de óculos e a irmã Bia, adolescente, de fone, cara feia | Eu sou o Theo. Tenho sete anos. E a minha irmã, a Bia, me odeia. |
+| 0:48 | [CLOSE-UP] Bia escondendo o controle do videogame no bolso do moletom | Ela esconde o controle do videogame. No moletom. E diz que foi o cachorro. |
+| 0:54 | [PLANO MÉDIO] Bia comendo o último pudim e deixando a colher suja na frente do Theo | Ela come o meu pudim. E deixa a colher na minha frente. Pra eu levar a culpa. |
+| 1:00 | [CLOSE-UP] Bia tirando Theo do sofá com o pé; balão de fala: lagartixa | Ela me tira do sofá com o pé. E só me chama de lagartixa. |
+| 1:06 | [PLANO MÉDIO] geladeira coberta de desenhos; um dinossauro roxo torto, assinado; a Bia arrancando ele escondida · [TEXTO NA TELA] "SUMIU O DINOSSAURO" | Mas uma semana antes do aniversário dela, aconteceu uma coisa esquisita. Sumiu da geladeira o meu desenho de dinossauro roxo. Eu sempre me desenho assim. |
+| 1:15 | [CLOSE-UP] o desenho dobrado aparecendo dentro da capinha do celular da Bia | Depois eu achei ele. Dobradinho. Dentro da capinha do celular dela. |
+| 1:20 | [PLANO MÉDIO] Theo olhando a irmã de longe, desconfiado | Eu achei que era pra me chantagear. Com ela, tudo é chantagem. |
+| 1:24 | [PLANO ABERTO] quintal; churrasco de aniversário; balões; os vizinhos com papel de aposta na mão | No dia dos dezoito anos dela, a rua inteira veio pro churrasco. E a aposta tava pegando fogo. |
+| 1:31 | [PLANO MÉDIO] vizinhos apontando: celular, namorado, violão | O Zeca apostou celular. A Dona Odete apostou no namorado. Meu pai apostou violão. |
+| 1:36 | [CLOSE-UP] Theo com o cofrinho aberto, moedas na mão | Eu apostei tudo em espelho. Ela vive no espelho. |
+| 1:40 | [PLANO MÉDIO] a Bia no meio do quintal, de camiseta branca, braços cruzados; relógio marcando meio-dia · [TEXTO NA TELA] "MEIO-DIA" | Ao meio-dia, todo mundo ficou quieto. A camiseta dela começou a brilhar. |
+| 1:45 | [ZOOM-IN] a camiseta enchendo de dinossauros roxos tortos, desenhados como criança | E apareceu... um dinossauro roxo. Depois outro. E outro. |
+| 1:48 | [CLOSE-UP] na barra da camiseta, em letra de criança: Theo, sete anos | Tudo torto. Do jeito que eu desenho. E na barra, com a minha letra: Theo, sete anos. |
+| 1:55 | [PLANO MÉDIO] os vizinhos de boca aberta; a mãe chorando; o pai rasgando o papel da aposta | A minha mãe chorou. Meu pai rasgou a aposta. Ninguém acertou. A Dona Odete, que era a banca, ficou com tudo. |
+| 2:03 | [CLOSE-UP] Theo olhando pra Bia, os olhos cheios | Eu olhei pra Bia. Ela tava vermelha. Mais vermelha que o vinagrete. |
+| 2:07 | [PLANO MÉDIO] Bia passando por Theo, bagunçando o cabelo dele com a mão | Ela passou do meu lado. Bagunçou o meu cabelo. E disse bem alto, pra rua ouvir: |
+| 2:13 | [CLOSE-UP] Bia de braços cruzados, desviando o olhar, dinossauros brilhando na camiseta | Eu só gostei do roxo. Combina com o meu tênis. |
+
+## 3. BLOCO DE NARRAÇÃO LIMPO
+Nessa cidade, quando você faz dezoito anos, a sua roupa ganha sozinha a estampa do que você mais ama. E na rua inteira tinha aposta sobre a estampa da minha irmã. O Seu Hélio, da padaria, anda de camisa estampada de sonho. Com recheio e tudo. A Dona Odete tem vestido de controle remoto. Ninguém na casa dela vê outro canal. O Zeca usa a camisa do time da cidade. A estampa vem até com o placar. Sempre perdendo. O dentista anda estampado de dinheiro. Ele jura que ama o sorriso das pessoas. E o técnico do nosso time anda de camisa do time adversário. Ainda não foi demitido. Mas tá perto. Eu sou o Theo. Tenho sete anos. E a minha irmã, a Bia, me odeia. Ela esconde o controle do videogame. No moletom. E diz que foi o cachorro. Ela come o meu pudim. E deixa a colher na minha frente. Pra eu levar a culpa. Ela me tira do sofá com o pé. E só me chama de lagartixa. Mas uma semana antes do aniversário dela, aconteceu uma coisa esquisita. Sumiu da geladeira o meu desenho de dinossauro roxo. Eu sempre me desenho assim. Depois eu achei ele. Dobradinho. Dentro da capinha do celular dela. Eu achei que era pra me chantagear. Com ela, tudo é chantagem. No dia dos dezoito anos dela, a rua inteira veio pro churrasco. E a aposta tava pegando fogo. O Zeca apostou celular. A Dona Odete apostou no namorado. Meu pai apostou violão. Eu apostei tudo em espelho. Ela vive no espelho. Ao meio-dia, todo mundo ficou quieto. A camiseta dela começou a brilhar. E apareceu... um dinossauro roxo. Depois outro. E outro. Tudo torto. Do jeito que eu desenho. E na barra, com a minha letra: Theo, sete anos. A minha mãe chorou. Meu pai rasgou a aposta. Ninguém acertou. A Dona Odete, que era a banca, ficou com tudo. Eu olhei pra Bia. Ela tava vermelha. Mais vermelha que o vinagrete. Ela passou do meu lado. Bagunçou o meu cabelo. E disse bem alto, pra rua ouvir: Eu só gostei do roxo. Combina com o meu tênis.
