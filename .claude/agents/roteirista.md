@@ -38,6 +38,15 @@ Variar os gêneros: 1. Comédia Absurda / Exagero; 2. Suspense / Terror Cósmico
 Data do lote: a que o pedido informar (AAAA-MM-DD); se não informar, `TZ=America/Sao_Paulo date +%F`.
 
 1. **Antes de escrever, leia o que já existe** para não repetir: `historico/premissas.md` (uma premissa por linha) e os títulos de `roteiros/*/`. Não repita a regra central de nenhuma premissa anterior, nem trocando só o objeto (ex.: "número na testa que conta X" já usado → não use outro "número que conta Y"). Varie também o tipo de twist e de final (A/B/C/D) dentro do lote.
+2b. **Modelo "a casa do que você ama" (pedido do usuário, 16/12): pelo menos 3 dos 10 roteiros seguem esta estrutura**, sem copiar a premissa (nada de casas no formato do que se ama), em gêneros diferentes entre si:
+   - Regra absurda que materializa um sentimento/traço em algo físico e enorme, explicada já na 1ª frase.
+   - 3-5 exemplos rápidos e engraçados da regra nos vizinhos (cada um com uma piada visual; o último exemplo é o mais absurdo).
+   - A família do narrador (criança) e como a regra aparece nela.
+   - Um antagonista próximo (irmã/irmão/primo/avó rabugenta) com 3 maldades concretas e uma lista de "3 coisas que ele ama".
+   - Um evento de passagem (aniversário, formatura, mudança) em que a regra vai revelar algo dessa pessoa; a rua toda aposta no resultado (apostas óbvias + a aposta amarga do narrador).
+   - Pistas plantadas (um material estranho, uma ordem esquisita, um gesto gentil "assustador" no meio do dia).
+   - Revelação: o resultado mostra que o antagonista ama o narrador; a última linha é a negação seca dele ("disse que era o formato mais barato").
+   Marque no cabeçalho: **Modelo:** casa-do-que-ama.
 2. **Lote = 10 roteiros, 2 de cada gênero**, na ordem: 01-02 Comédia Absurda, 03-04 Suspense/Terror, 05-06 Emocionante, 07-08 Mistério Escolar/Cotidiano, 09-10 Ironia/Sátira Social.
 3. **Tamanho**: o BLOCO DE NARRAÇÃO LIMPO tem entre **300 e 420 palavras** (a voz pt-BR fala ~2,6 palavras/s; isso dá de 1min55s a 2min40s, e nunca menos de 1min20s). Conte com `wc -w`.
 4. **Abertura**: a primeira palavra do bloco limpo é "Nesse mundo," ou "Nessa cidade,".
