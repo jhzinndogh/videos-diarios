@@ -50,18 +50,19 @@ O estado **fica** até mudar. Campos:
 - `cara`: `neutro sorriso convencido risada desconfiado orgulhoso chocado maravilhado nervoso entediado piscando preocupado triste bravo medo sono`
 - `pose`: `parado bracos_cima comemora grita aponta aponta_cima acena pensando maos_rosto chora bracos_cruzados segura abraco ombros olha_cima olha_baixo treme pula danca deitado anda corre celular`
 - `fala`: segundos de boca mexendo a partir daquele momento (só em falas citadas)
-- `mao`: `celular livro pao xicara carta bola chave caixa flor microfone lanterna prato` ou `null`
+- `mao`: `celular livro pao xicara carta bola chave caixa flor microfone lanterna prato regua` ou `null` (`regua` com `pose: aponta` fica apontada para a frente: bom para medir)
 - **A REGRA VISÍVEL** (o que faz a história se entender sem som):
   - `nuca`: número pequeno desenhado na nuca (`"1"`, `"7"`), `null` tira. Gira com a cabeça; o cabelo `longo` esconde, `curto`/`coque`/`careca` mostram (`rabo` cobre em parte). Para ver: câmera manual atrás da cabeça (pessoa em pé com `olha: 0` em `[x,z]`: `cam p [x+0.3, 4.45, z-2.3]`, `l [x, 4.15, z-0.6]`, fov ~34)
   - `numero`: texto curto num visor verde acima da cabeça (`"0"`, `"312"`, `"7h"`, `"R$5"`), `null` para tirar
   - `blocos`: n blocos empilhados no chapéu (até 30)
   - `brilho`: aura colorida (hex) ou `null`
   - `chapeu`: troca a cor dos blocos do chapéu a partir daquele momento (hex; `null` volta à cor do elenco). Precisa de `blocos` ≥ 1 para aparecer
+  - `orelha`: tamanho das orelhas (1 = normal, 2-4 = orelhão, até ~8; `null` esconde, que é o padrão). Mudar o valor dá um POF (estoura e assenta). Cresce para cima e abre para os lados
   - `escala`: tamanho (0.5 = metade, 2 = gigante)
   - `flutua`: altura em unidades (flutuando com balanço)
   - `visivel: false` some
   - `sentado: true/false` força sentado/em pé
-- `figurantes` (global): `numero [min,max]`, `blocos [min,max]`, `brilho`, `escala [min,max]`, `flutua`, `cara` — a cidade inteira segue a regra.
+- `figurantes` (global): `orelha [min,max]` (+ `orelhaPof: [palavras]`: cada palavra soma +1 na orelha de todos, com POF escalonado), `numero [min,max]`, `blocos [min,max]`, `brilho`, `escala [min,max]`, `flutua`, `cara` — a cidade inteira segue a regra.
 
 ## Tomadas (câmera)
 Uma tomada a cada 2-4 s (corte na primeira palavra forte da frase). A primeira tomada mostra o protagonista grande, com a regra visível, no 1º segundo.

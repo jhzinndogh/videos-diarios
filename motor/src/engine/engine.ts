@@ -19,6 +19,7 @@ type Estado = {
   lugar?: string; pos?: string | [number, number]; dur?: number; olha?: string | number;
   cara?: string; pose?: string; fala?: number; numero?: string | null; nuca?: string | null; blocos?: number; brilho?: string | null; chapeu?: string | null;
   escala?: number; flutua?: number; mao?: string | null; visivel?: boolean; sentado?: boolean;
+  orelha?: number | null;
 };
 type Tomada = {
   palavra: number; lugar: string; plano?: string; foco?: string; com?: string; mov?: string; lado?: number;
@@ -34,7 +35,7 @@ export type Plano = {
   titulo?: string; genero?: string;
   lugares: Record<string, { tipo: SetType; ceu?: string; placas?: string[]; figurantes?: number }>;
   elenco: Record<string, Record<string, any>>;
-  figurantes?: { numero?: [number, number]; blocos?: [number, number]; brilho?: string; cara?: string; escala?: [number, number]; flutua?: boolean };
+  figurantes?: { orelha?: [number, number]; orelhaPof?: number[]; numero?: [number, number]; blocos?: [number, number]; brilho?: string; cara?: string; escala?: [number, number]; flutua?: boolean };
   tomadas: Tomada[];
   eventos?: Evento[];
   adesivos?: { palavra: number; texto: string; cor?: string; em?: string | V; lugar?: string; tam?: number; dur?: number }[];
@@ -85,6 +86,7 @@ const PROPS: Record<string, (g: THREE.Group) => void> = {
   microfone: (g) => { box(g, 0.2, 0.8, 0.2, "#2f3540", 0, 0.2, 0.2, 0.02); box(g, 0.4, 0.4, 0.4, "#9aa0a8", 0, 0.7, 0.2, 0.03); },
   lanterna: (g) => { box(g, 0.3, 0.3, 0.9, "#2f3540", 0, 0, 0.4, 0.02); box(g, 0.32, 0.32, 0.1, toon("#fff3b0", 1), 0, 0, 0.88, false); },
   prato: (g) => box(g, 1.2, 0.1, 1.2, "#ffffff", 0, 0, 0.4, 0.02),
+  regua: (g) => { box(g, 0.12, 2.8, 0.42, "#f2d04a", 0, -1.0, 0.25, 0.02); for (let i = 0; i < 9; i++) box(g, 0.14, 0.05, i % 2 ? 0.14 : 0.24, "#2a2a2a", 0, -2.2 + i * 0.3, 0.25 + (i % 2 ? 0.14 : 0.09), false); },
 };
 
 const visorTex = new Map<string, THREE.Texture>();
@@ -109,6 +111,15 @@ const nucaMap = (txt: string) => {
   return nucaTex.get(txt)!;
 };
 
+// orelha que muda dá um POF (estoura e assenta em 8 quadros)
+const POF = [0.25, 0.75, 1.2, 1.28, 1.12, 0.96, 1.02, 1];
+const earPop = (k: number | null | undefined, de: number | undefined, at: number | undefined, f: number) => {
+  if (k == null) return k;
+  if (at === undefined || de === undefined || f - at >= POF.length || f < at) return k;
+  const d0 = de || 1; // escondida -> aparece: estoura a partir do tamanho normal
+  return d0 + (k - d0) * POF[f - at];
+};
+
 // ---------------- linha do tempo por personagem ----------------
 type Track = { f: number; e: Estado }[];
 const lerp3 = (a: V, b: V, t: number): V => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
@@ -129,7 +140,7 @@ export class Engine {
   nucaM: Record<string, THREE.Mesh> = {};
   props: Record<string, Record<string, THREE.Group>> = {};
   tracks: Record<string, Track> = {};
-  extras: { c: Char; set: string; m: Mark; seed: number; num?: string; hat: number; sc: number; fl: boolean }[] = [];
+  extras: { c: Char; set: string; m: Mark; seed: number; num?: string; hat: number; sc: number; fl: boolean; ear?: number }[] = [];
   objs: { o: Objeto; g: THREE.Object3D }[] = [];
   stickers: (Sticker & { lugar?: string })[] = [];
   shots: (Tomada & { a: number; b: number })[];
@@ -191,7 +202,7 @@ export class Engine {
         R.add(c.root);
         const num = F.numero ? String(Math.round(F.numero[0] + r() * (F.numero[1] - F.numero[0]))) : undefined;
         const sc = F.escala ? F.escala[0] + r() * (F.escala[1] - F.escala[0]) : 1;
-        this.extras.push({ c, set: id, m: s.extras[i], seed: r() * 100, num, hat: F.blocos ? Math.round(F.blocos[0] + r() * (F.blocos[1] - F.blocos[0])) : 0, sc, fl: !!F.flutua });
+        this.extras.push({ c, set: id, m: s.extras[i], seed: r() * 100, num, hat: F.blocos ? Math.round(F.blocos[0] + r() * (F.blocos[1] - F.blocos[0])) : 0, sc, fl: !!F.flutua, ear: F.orelha ? F.orelha[0] + r() * (F.orelha[1] - F.orelha[0]) : undefined });
         if (num) { const b = new THREE.Sprite(new THREE.SpriteMaterial({ map: visor(num), transparent: true })); c.root.userData.badge = b; R.add(b); }
         if (F.brilho) { const au = new THREE.Mesh(new THREE.BoxGeometry(3.1, 6.6, 1.9), new THREE.MeshBasicMaterial({ color: F.brilho, transparent: true, opacity: 0.25, depthWrite: false, blending: THREE.AdditiveBlending })); au.position.y = 2.9; c.root.add(au); }
       }
@@ -231,12 +242,13 @@ export class Engine {
 
   /** estado acumulado do personagem no quadro f (+ de onde veio, para caminhar) */
   stateAt(id: string, f: number) {
-    const st: Estado & { fromPos?: string | [number, number]; posAt?: number; falaAt?: number } = {};
+    const st: Estado & { fromPos?: string | [number, number]; posAt?: number; falaAt?: number; orelhaDe?: number; orelhaAt?: number } = {};
     for (const { f: kf, e } of this.tracks[id]) {
       if (kf > f) break;
       if (e.lugar && e.lugar !== st.lugar) { st.fromPos = undefined; }
       if (e.pos !== undefined && e.pos !== st.pos) { st.fromPos = e.lugar && e.lugar !== st.lugar ? undefined : st.pos; st.posAt = kf; st.dur = e.dur; }
       if (e.fala !== undefined) st.falaAt = kf;
+      if (e.orelha !== undefined && e.orelha !== st.orelha) { st.orelhaDe = st.orelha ?? 0; st.orelhaAt = kf; }
       Object.assign(st, e);
       if (e.pos === undefined) st.dur = st.dur;
     }
@@ -306,6 +318,7 @@ export class Engine {
       const ex = cara(st.cara);
       c.setFace(ex, talk, ex !== "sleepy" && ex !== "wink" && blinkAt(f, i * 0.37));
       if (!sentado && !walking) c.hips.position.y += Math.sin(f * 0.09 + i) * 0.03;
+      c.setEars(earPop(st.orelha, st.orelhaDe, st.orelhaAt, f));
       c.setHatColor(st.chapeu ?? c.look.hat);
       c.setHat(st.blocos ?? 0, f - (st.posAt ?? 0) < 6 ? 99 : 99, (st.blocos ?? 0) > 8 ? 0.08 : 0, f);
       // mão
@@ -341,6 +354,12 @@ export class Engine {
       const fx = cara(PLANO.figurantes?.cara ?? (["neutro", "sorriso", "entediado", "convencido"][i % 4]));
       c.setFace(fx, i % 3 === 0 && ((f + i * 5) % 90) < 40 && ((f >> 2) & 1) === 0, blinkAt(f, e.seed));
       c.setHat(e.hat, 99, 0.06, f + e.seed * 10);
+      if (e.ear !== undefined) {
+        // orelhaPof: cada palavra listada aumenta +1 a orelha de todos os figurantes (POF escalonado)
+        let k = e.ear, from = e.ear, at: number | undefined;
+        for (const w of PLANO.figurantes?.orelhaPof ?? []) { const a = W(w) + Math.floor((e.seed * 7) % 9); if (f >= a) { from = k; k += 1; at = a; } }
+        c.setEars(earPop(k, from, at, f));
+      }
     });
     this.root.updateMatrixWorld(true);
     this.extras.forEach((e) => {

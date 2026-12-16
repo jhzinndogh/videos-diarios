@@ -88,6 +88,7 @@ export class Char {
   blocks: THREE.Mesh[] = [];
   faceMat: THREE.MeshToonMaterial;
   prop = new THREE.Group(); // held in the right hand
+  ears: THREE.Group[] = []; // orelhas (estado `orelha`): escondidas até alguém pedir
   look: Look;
   constructor(look: Look, maxHat = 24) {
     this.look = look;
@@ -133,6 +134,13 @@ export class Char {
     if (L.cap) { box(this.head, 1.38, 0.4, 1.38, L.cap, 0, 1.42, 0, 0.035); box(this.head, 1.2, 0.1, 0.7, L.cap, 0, 1.27, L.capBack ? -0.95 : 0.95, 0.03); }
     if (L.tie) box(this.hips, 0.3, 1.4, 0.06, L.tie, 0, 3.2, 0.53, 0.02);
     if (L.skirt) box(this.hips, 2.15, 0.9, 1.15, L.skirt, 0, 1.6, 0, 0.04);
+    // ears: pivot on the side of the head; scale grows mostly upward and flares out
+    for (const sx of [-1, 1]) {
+      const e = new THREE.Group(); e.position.set(sx * 0.625, 0.6, 0); this.head.add(e);
+      box(e, 0.16, 0.55, 0.42, L.skin, sx * 0.08, 0.1, 0, 0.03);
+      box(e, 0.04, 0.36, 0.24, shade(L.skin, 0.72), sx * 0.17, 0.1, 0.02, false);
+      e.visible = false; this.ears.push(e);
+    }
     // hat stack
     this.hat.position.y = hs === "messy" ? 2.05 : 1.42;
     this.head.add(this.hat);
@@ -164,6 +172,16 @@ export class Char {
     this.hatColor = hex;
     const alt = hex === this.look.hat && this.look.hat2 ? this.look.hat2 : shade(hex, 0.86);
     this.blocks.forEach((b, i) => { b.material = toon(i % 2 ? alt : hex); });
+  }
+  /** k = tamanho da orelha (1 = normal, 0/null = escondida) */
+  setEars(k: number | null | undefined) {
+    const on = k != null && k > 0.05;
+    this.ears.forEach((e, i) => {
+      e.visible = on; if (!on) return;
+      const sx = i ? 1 : -1;
+      e.scale.set(1 + (k! - 1) * 0.12, k!, 0.5 + 0.5 * k!);
+      e.rotation.z = -sx * Math.min(0.38, 0.08 + 0.04 * k!);
+    });
   }
   hatTop(n: number) {
     const v = new THREE.Vector3(0, this.hat.position.y + n * HAT_H + 0.4, 0);
