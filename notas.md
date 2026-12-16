@@ -1,0 +1,11 @@
+# Vídeos de 2026-12-16-animado
+- 01 — O pai que virou cômoda · Comédia Absurda / Exagero · 2:13
+- 02 — O lençol de casal · Comédia Absurda / Exagero · 2:03
+- 03 — Os espantalhos viraram · Suspense / Terror Urbano · FALTOU (sem vídeo)
+- 04 — O botão depois do sete · Suspense / Terror Urbano · FALTOU (sem vídeo)
+- 05 — O dinossauro roxo · Emocionante / Família (com humor) · FALTOU (sem vídeo)
+- 06 — A mangueira do Seu Valdemar · Emocionante / Amizade (com humor) · FALTOU (sem vídeo)
+- 07 — O sino que não toca · Mistério Escolar / Cotidiano · FALTOU (sem vídeo)
+- 08 — O primeiro pão · Mistério / Cotidiano · FALTOU (sem vídeo)
+- 09 — O hospital de promessas · Ironia / Sátira Social · FALTOU (sem vídeo)
+- 10 — O cachorro que late pra mim · Ironia / Sátira Social · FALTOU (sem vídeo)
