@@ -8,4 +8,4 @@
 - 07 — A orelha da fofoca · Mistério Escolar / Cotidiano · 2:08
 - 08 — As bolinhas roxas · Mistério Cotidiano · 2:11
 - 09 — A fita da escola · Ironia / Sátira Social · 2:08
-- 10 — As placas da tia Neide · Ironia / Sátira Social · FALTOU (sem vídeo)
+- 10 — As placas da tia Neide · Ironia / Sátira Social · 2:13
