@@ -1,0 +1,35 @@
+# 10 — Os termos de uso
+**Premissa:** Nessa cidade, todo termo de uso que você aceita sem ler vira verdade na hora; o pai do Lucas pede pizza e a família vira propriedade da pizzaria. · **Gênero:** Ironia / Sátira Social · **Final:** D (cliffhanger / gancho de loop)
+**Detalhe plantado:** o Lucas é o menino esquisito que lê manual de tudo, até de ventilador, e os amigos riem dizendo que ler termo de uso é coisa de quem não tem vida (0:43) → **Colheita:** o Lucas lê as novecentas páginas e acha a cláusula cento e doze, escondida: quem ler até aqui vira dono da empresa, a gente sabe que ninguém vai ler. Ele vira dono da pizzaria, liberta a família e escreve os próprios termos de uma página. Quatro mil pessoas aceitam sem ler, inclusive o prefeito, que ainda não leu a cláusula dois.
+
+## 2. ROTEIRO DE PRODUÇÃO
+| Tempo | Câmera & Visual | Narração |
+|---|---|---|
+| 0:00 | [PLANO MÉDIO] sala; um homem aperta aceito no celular e um pergaminho gigante cai do teto em cima dele · [TEXTO NA TELA] "LI E ACEITO" | Nessa cidade, todo termo de uso que você aceita sem ler vira verdade. Na hora. |
+| 0:06 | [CLOSE-UP] a família inteira de boné de pizzaria, com um carimbo na testa: propriedade | E ontem, a minha família inteira virou propriedade de uma pizzaria. |
+| 0:10 | [PLANO MÉDIO] Seu Hélio espirra e começa a fazer polichinelos sem parar, no meio da padaria | O Seu Hélio baixou um aplicativo de ginástica. Agora, cada espirro, cem polichinelos. |
+| 0:15 | [TRANSIÇÃO RÁPIDA / WHIP PAN] Dona Odete vestida de coringa de baralho, com chapéu de guizo | A Dona Odete aceitou os termos de um jogo de cartas. Virou o coringa. Com chapéu de guizo. |
+| 0:22 | [PLANO MÉDIO] praça; Zeca preso num círculo no chão em volta de um roteador, sem conseguir sair | O Zeca aceitou o wi-fi grátis da praça. Agora não pode ficar a mais de dez metros do roteador. |
+| 0:29 | [CLOSE-UP] um advogado de barba branca, enterrado em papel, lendo com lupa | E o advogado da cidade é o único que lê tudo. Ainda tá num termo de dois mil e dezenove. Página oito mil. |
+| 0:38 | [PLANO MÉDIO] quarto; Lucas de óculos lendo o manual do liquidificador com lanterna; pilhas de manuais | Eu sou o Lucas. Eu leio manual. De liquidificador. De micro-ondas. De ventilador. |
+| 0:43 | [PLANO MÉDIO] escola; os amigos rindo do Lucas, que lê o verso da caixa de leite · [TEXTO NA TELA] "O MENINO DO MANUAL" | Meus amigos riem. Dizem que ler termo de uso é coisa de quem não tem vida. |
+| 0:49 | [CLOSE-UP] Lucas dando de ombros | Eu não tenho vida mesmo. Mas tenho óculos. |
+| 0:52 | [PLANO MÉDIO] sala de jantar; o pai aperta aceito no aplicativo de pizza, sem olhar | Sexta, meu pai pediu pizza num aplicativo novo. Apertou aceito sem ler. Como sempre. |
+| 0:58 | [PLANO ABERTO] uma luz vermelha desce na sala de jantar; letreiro: Pizzaria Massa Feliz | Uma luz vermelha desceu na sala. E a gente virou propriedade da Pizzaria Massa Feliz. |
+| 1:03 | [CLOSE-UP] a mãe puxando um boné de pizzaria que não sai da cabeça | A minha mãe ganhou um boné da pizzaria. Não sai da cabeça. Nem no banho. |
+| 1:09 | [PLANO MÉDIO] o pai correndo pela rua com caixas de pizza empilhadas, sem moto | Meu pai virou entregador. Sem moto. Correndo. |
+| 1:12 | [PLANO MÉDIO] a irmã falando sem parar, com balão de promoção | A minha irmã só fala uma frase: aproveite a promoção de terça. |
+| 1:17 | [ZOOM-IN] uma placa nova pregada na porta da casa: filial quarenta e dois | E a nossa casa ganhou uma placa: filial número quarenta e dois. |
+| 1:21 | [CLOSE-UP] Lucas, o único sem boné, com o celular na mão | Eu era o único sem boné. Porque eu ainda não tinha aceitado. Eu tava lendo. |
+| 1:27 | [PLANO MÉDIO] noite; Lucas debaixo do cobertor com lanterna; o rolo de texto descendo até o chão | Os termos tinham novecentas páginas. Eu li a noite inteira. Com lanterna. |
+| 1:32 | [ZOOM-IN] página oitocentos e noventa e nove; uma frase pequenininha no rodapé · [TEXTO NA TELA] "CLÁUSULA CENTO E DOZE" | Na página oitocentos e noventa e nove, tinha uma frase escondida. Letrinha minúscula. Cláusula cento e doze. |
+| 1:38 | [CLOSE-UP] a frase ampliada; Lucas lendo devagar | Dizia: quem ler até aqui vira dono da empresa. Pode ficar tranquilo. Ninguém vai ler. |
+| 1:44 | [PLANO MÉDIO] Lucas aperta li e aceito; a placa da pizzaria na porta muda pra: dono Lucas | Eu li. Aceitei. E de manhã, a pizzaria era minha. |
+| 1:48 | [PLANO MÉDIO] o boné sai da cabeça da mãe; o pai senta, suado; a irmã fala normal | Tirei o boné da minha mãe. Dei férias pro meu pai. A minha irmã voltou a falar mal de mim. Normal. |
+| 1:56 | [CLOSE-UP] Lucas escrevendo os termos de uso dele, uma página só, com cara de esperto | Agora, a pizzaria tem termos novos. Eu que escrevi. Uma página só. |
+| 2:00 | [ZOOM-IN] cláusula um na tela: todo cliente me dá a sobremesa toda sexta | Cláusula um: quem aceitar sem ler me dá a sobremesa. Toda sexta. |
+| 2:05 | [PLANO ABERTO] praça; uma fila enorme de gente carregando pudins, bolos e sorvetes até a casa do Lucas | Ontem, quatro mil pessoas aceitaram. Sem ler. |
+| 2:08 | [CLOSE-UP] no fim da fila, o prefeito com um pudim na mão, sorrindo; corte seco | Inclusive o prefeito. Que ainda não leu a cláusula dois. |
+
+## 3. BLOCO DE NARRAÇÃO LIMPO
+Nessa cidade, todo termo de uso que você aceita sem ler vira verdade. Na hora. E ontem, a minha família inteira virou propriedade de uma pizzaria. O Seu Hélio baixou um aplicativo de ginástica. Agora, cada espirro, cem polichinelos. A Dona Odete aceitou os termos de um jogo de cartas. Virou o coringa. Com chapéu de guizo. O Zeca aceitou o wi-fi grátis da praça. Agora não pode ficar a mais de dez metros do roteador. E o advogado da cidade é o único que lê tudo. Ainda tá num termo de dois mil e dezenove. Página oito mil. Eu sou o Lucas. Eu leio manual. De liquidificador. De micro-ondas. De ventilador. Meus amigos riem. Dizem que ler termo de uso é coisa de quem não tem vida. Eu não tenho vida mesmo. Mas tenho óculos. Sexta, meu pai pediu pizza num aplicativo novo. Apertou aceito sem ler. Como sempre. Uma luz vermelha desceu na sala. E a gente virou propriedade da Pizzaria Massa Feliz. A minha mãe ganhou um boné da pizzaria. Não sai da cabeça. Nem no banho. Meu pai virou entregador. Sem moto. Correndo. A minha irmã só fala uma frase: aproveite a promoção de terça. E a nossa casa ganhou uma placa: filial número quarenta e dois. Eu era o único sem boné. Porque eu ainda não tinha aceitado. Eu tava lendo. Os termos tinham novecentas páginas. Eu li a noite inteira. Com lanterna. Na página oitocentos e noventa e nove, tinha uma frase escondida. Letrinha minúscula. Cláusula cento e doze. Dizia: quem ler até aqui vira dono da empresa. Pode ficar tranquilo. Ninguém vai ler. Eu li. Aceitei. E de manhã, a pizzaria era minha. Tirei o boné da minha mãe. Dei férias pro meu pai. A minha irmã voltou a falar mal de mim. Normal. Agora, a pizzaria tem termos novos. Eu que escrevi. Uma página só. Cláusula um: quem aceitar sem ler me dá a sobremesa. Toda sexta. Ontem, quatro mil pessoas aceitaram. Sem ler. Inclusive o prefeito. Que ainda não leu a cláusula dois.

@@ -49,3 +49,13 @@
 2026-12-17 · Nessa cidade, quando alguém se muda, a mala cresce do tamanho da saudade e a etiqueta diz do que vai sentir falta (a etiqueta da mala) [casa-do-que-ama]
 2026-12-17 · Nessa cidade, o sol só nasce quando o prefeito acorda (o prefeito que não dorme)
 2026-12-17 · Nessa cidade, toda notícia falsa repassada no grupo da família vira verdade por um dia (a sidade esiste)
+2026-12-17-animado · Nessa cidade, o seu cabelo vira a última coisa que você pesquisou na internet (o gorro da Lívia) [estilo-regra-referencia]
+2026-12-17-animado · Nessa cidade, tudo que você pega emprestado e não devolve gruda nas suas costas (o filho emprestado)
+2026-12-17-animado · Nessa cidade, toda foto de família se atualiza sozinha e mostra quem está dentro de casa agora (a foto da estante)
+2026-12-17-animado · Nessa cidade, o céu desce um palmo toda noite, e as estrelas são furinhos em fila (a tampa do céu)
+2026-12-17-animado · Nessa cidade, o bolo de aniversário sai do forno com a forma do melhor dia do seu ano (o bolo do meu vô) [estilo-regra-referencia]
+2026-12-17-animado · Nessa cidade, cada passo deixa uma pegada colorida que só some depois de um ano (as pegadas laranja)
+2026-12-17-animado · Nessa cidade, a comida tem a cor do humor de quem cozinhou (a merenda roxa)
+2026-12-17-animado · Nessa cidade, o travesseiro amanhece com a forma do que você sonhou (o travesseiro do meu pai) [estilo-regra-referencia]
+2026-12-17-animado · Nessa cidade, a sua cadeira tem o tamanho da importância do seu cargo (a cadeira da minha mãe) [estilo-regra-referencia]
+2026-12-17-animado · Nessa cidade, todo termo de uso que você aceita sem ler vira verdade na hora (os termos de uso)

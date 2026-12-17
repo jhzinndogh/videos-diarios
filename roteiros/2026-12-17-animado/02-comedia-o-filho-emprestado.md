@@ -1,0 +1,35 @@
+# 02 — O filho emprestado
+**Premissa:** Nessa cidade, tudo que você pega emprestado e não devolve gruda nas suas costas; o Lucas, de dez anos, nunca desceu dos ombros do pai. · **Gênero:** Comédia Absurda / Exagero · **Final:** C (comédia cíclica)
+**Detalhe plantado:** toda vez que o pai passa com o Lucas nos ombros pela padaria, a Dona Cida aperta a bochecha dele e diz: como cresceu, hein (0:49) → **Colheita:** o pai não pegou nada emprestado na vida, só o Lucas: dez anos atrás, na fila da padaria, a Dona Cida pediu segura ele um minutinho e nunca voltou. Ela pega o filho de volta, ele pisa no chão pela primeira vez, e ela devolve: pode ficar. Atrás do balcão, grudado no Seu Hélio, tem outro filho dela, de quarenta anos.
+
+## 2. ROTEIRO DE PRODUÇÃO
+| Tempo | Câmera & Visual | Narração |
+|---|---|---|
+| 0:00 | [PLANO MÉDIO] rua; um homem anda curvado com uma geladeira grudada nas costas, PLOC · [TEXTO NA TELA] "EMPRESTOU? GRUDOU." | Nessa cidade, tudo que você pega emprestado e não devolve gruda nas suas costas. |
+| 0:05 | [CLOSE-UP] menino de dez anos nos ombros do pai, olhando o chão lá embaixo com curiosidade | E eu tenho dez anos. E nunca pisei no chão. |
+| 0:09 | [PLANO MÉDIO] Seu Valdemar dormindo de bruços na cama, com um cortador de grama grudado nas costas | O Seu Valdemar pegou o cortador de grama do vizinho. Em dois mil e quinze. Dorme de bruços desde então. |
+| 0:17 | [TRANSIÇÃO RÁPIDA / WHIP PAN] Dona Odete entalada numa porta, com um guarda-chuva aberto grudado nas costas | A Dona Odete pegou um guarda-chuva emprestado. Aberto. Ela não passa em porta nenhuma. |
+| 0:22 | [PLANO MÉDIO] sala de aula; Zeca com trinta e duas canetas espetadas nas costas, parecendo um porco-espinho | O Zeca pediu uma caneta em cada prova. Hoje tem trinta e duas nas costas. Parece um porco-espinho. |
+| 0:29 | [PLANO ABERTO] rua; Tio Rubens andando de lado, com um carro inteiro grudado nas costas | E o Tio Rubens pegou emprestado o carro do sogro. Faz três anos que ele anda de lado. |
+| 0:36 | [PLANO MÉDIO] padaria; Lucas nos ombros do pai, os dois no balcão | Eu sou o Lucas. Eu ando nos ombros do meu pai. Desde bebê. Pra todo lugar. |
+| 0:42 | [CLOSE-UP] o pai sorrindo, orgulhoso; Lucas comendo pão em cima da cabeça dele, farelo caindo | Escola, padaria, dentista. Meu pai diz que é costume de família. Que pai bom carrega o filho. |
+| 0:49 | [PLANO MÉDIO] Dona Cida, atrás do balcão, apertando a bochecha do Lucas, com um olhar comprido | E na padaria, a Dona Cida sempre aperta a minha bochecha. E diz: como cresceu, hein. |
+| 0:55 | [PLANO ABERTO] quintal da escola em festa junina; bandeirinhas; crianças dentro de sacos; um bolo de fubá no prêmio | Até a festa junina da escola. Corrida do saco. Valendo um bolo de fubá inteiro. |
+| 1:01 | [CLOSE-UP] o pai, decidido, segurando o Lucas pela cintura | Meu pai disse: hoje você desce. |
+| 1:03 | [PLANO MÉDIO] o pai puxa, a diretora puxa, a mãe puxa; o Lucas não sai do lugar · [TEXTO NA TELA] "GRUDADO" | Ele puxou. A diretora puxou. A minha mãe puxou. Eu não desci. Tava grudado. |
+| 1:08 | [CLOSE-UP] a mãe de braços cruzados, desconfiada | A minha mãe ficou branca. Ela disse: Rogério, o que foi que você pegou emprestado? |
+| 1:14 | [PLANO MÉDIO] sala de jantar; o pai jurando com a mão no peito | Meu pai jurou. Nunca pegou nada. Nem caneta. Nem açúcar. Nem guarda-chuva. |
+| 1:19 | [ZOOM-IN] vista de trás do pai: as costas vazias, só o Lucas grudado nos ombros | E era verdade. Nas costas dele, não tinha nada. Só uma coisa. Eu. |
+| 1:24 | [CLOSE-UP] a mãe olhando pro pai; o pai olhando pro Lucas; o Lucas olhando pro chão | Minha mãe olhou pro meu pai. Meu pai olhou pra mim. Eu olhei pro chão. Que eu nunca pisei. |
+| 1:31 | [TRANSIÇÃO RÁPIDA] flashback em tons sépia: fila da padaria, uma mulher entrega um bebê pro pai | Aí ele lembrou. Dez anos atrás. Fila da padaria. Uma mulher disse: segura ele um minutinho? |
+| 1:37 | [CLOSE-UP] o pai jovem segurando o bebê, olhando a porta vazia | Ele segurou. E ela nunca voltou. |
+| 1:40 | [PLANO MÉDIO] a mãe, chocada, depois achando graça | A minha mãe disse: eu sempre achei esse menino bonito demais pra ser nosso. |
+| 1:45 | [PLANO MÉDIO] padaria; o pai, com o Lucas nos ombros, na frente da Dona Cida | A gente correu pra padaria. Meu pai perguntou: Cida, isso aqui é seu? |
+| 1:50 | [CLOSE-UP] Dona Cida coçando a cabeça | Ela olhou bem. E disse: ixe. Tinha esquecido. |
+| 1:53 | [ZOOM-IN] Dona Cida pega o Lucas; PLOC, ele desgruda; os pés dele tocam o chão pela primeira vez · [TEXTO NA TELA] "PRIMEIRO PASSO" | Ela me pegou. PLOC. E os meus pés tocaram o chão. Era duro. Eu não gostei. |
+| 1:59 | [PLANO MÉDIO] Dona Cida coloca o Lucas de volta nos ombros do pai, como quem devolve um pacote | Ela me olhou de cima a baixo. E disse: pode ficar, Rogério. E me devolveu. |
+| 2:05 | [PLANO ABERTO] atrás do balcão, o Seu Hélio amassando pão com um homem de quarenta anos e bigode grudado nas costas, lendo jornal | Aí ela virou pro balcão. Grudado nas costas do Seu Hélio, tinha um homem de bigode. Lendo jornal. |
+| 2:12 | [CLOSE-UP] Dona Cida dando de ombros | Ela disse: aquele ali também é meu. Emprestei em mil novecentos e oitenta e quatro. |
+
+## 3. BLOCO DE NARRAÇÃO LIMPO
+Nessa cidade, tudo que você pega emprestado e não devolve gruda nas suas costas. E eu tenho dez anos. E nunca pisei no chão. O Seu Valdemar pegou o cortador de grama do vizinho. Em dois mil e quinze. Dorme de bruços desde então. A Dona Odete pegou um guarda-chuva emprestado. Aberto. Ela não passa em porta nenhuma. O Zeca pediu uma caneta em cada prova. Hoje tem trinta e duas nas costas. Parece um porco-espinho. E o Tio Rubens pegou emprestado o carro do sogro. Faz três anos que ele anda de lado. Eu sou o Lucas. Eu ando nos ombros do meu pai. Desde bebê. Pra todo lugar. Escola, padaria, dentista. Meu pai diz que é costume de família. Que pai bom carrega o filho. E na padaria, a Dona Cida sempre aperta a minha bochecha. E diz: como cresceu, hein. Até a festa junina da escola. Corrida do saco. Valendo um bolo de fubá inteiro. Meu pai disse: hoje você desce. Ele puxou. A diretora puxou. A minha mãe puxou. Eu não desci. Tava grudado. A minha mãe ficou branca. Ela disse: Rogério, o que foi que você pegou emprestado? Meu pai jurou. Nunca pegou nada. Nem caneta. Nem açúcar. Nem guarda-chuva. E era verdade. Nas costas dele, não tinha nada. Só uma coisa. Eu. Minha mãe olhou pro meu pai. Meu pai olhou pra mim. Eu olhei pro chão. Que eu nunca pisei. Aí ele lembrou. Dez anos atrás. Fila da padaria. Uma mulher disse: segura ele um minutinho? Ele segurou. E ela nunca voltou. A minha mãe disse: eu sempre achei esse menino bonito demais pra ser nosso. A gente correu pra padaria. Meu pai perguntou: Cida, isso aqui é seu? Ela olhou bem. E disse: ixe. Tinha esquecido. Ela me pegou. PLOC. E os meus pés tocaram o chão. Era duro. Eu não gostei. Ela me olhou de cima a baixo. E disse: pode ficar, Rogério. E me devolveu. Aí ela virou pro balcão. Grudado nas costas do Seu Hélio, tinha um homem de bigode. Lendo jornal. Ela disse: aquele ali também é meu. Emprestei em mil novecentos e oitenta e quatro.
