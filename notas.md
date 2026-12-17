@@ -5,7 +5,7 @@
 - 04 — A tampa do céu · Suspense / Terror Cósmico · 1:59
 - 05 — O bolo do meu vô · Emocionante / Família · 2:09
 - 06 — As pegadas laranja · Emocionante / Amizade · 2:17
-- 07 — A merenda roxa · Mistério Escolar / Cotidiano · FALTOU (sem vídeo)
-- 08 — O travesseiro do meu pai · Mistério / Cotidiano (com família) · FALTOU (sem vídeo)
+- 07 — A merenda roxa · Mistério Escolar / Cotidiano · 2:24
+- 08 — O travesseiro do meu pai · Mistério / Cotidiano (com família) · 2:18
 - 09 — A cadeira da minha mãe · Ironia / Sátira Social · FALTOU (sem vídeo)
 - 10 — Os termos de uso · Ironia / Sátira Social · FALTOU (sem vídeo)
