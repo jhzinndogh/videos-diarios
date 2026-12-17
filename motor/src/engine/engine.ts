@@ -20,6 +20,7 @@ type Estado = {
   cara?: string; pose?: string; fala?: number; numero?: string | null; nuca?: string | null; blocos?: number; brilho?: string | null; chapeu?: string | null;
   escala?: number; flutua?: number; mao?: string | null; visivel?: boolean; sentado?: boolean;
   orelha?: number | null;
+  opacidade?: number; chao?: boolean;
 };
 type Tomada = {
   palavra: number; lugar: string; plano?: string; foco?: string; com?: string; mov?: string; lado?: number;
@@ -33,7 +34,7 @@ type Objeto = {
 };
 export type Plano = {
   titulo?: string; genero?: string;
-  lugares: Record<string, { tipo: SetType; ceu?: string; placas?: string[]; figurantes?: number }>;
+  lugares: Record<string, { tipo: SetType; ceu?: string; placas?: string[]; figurantes?: number; opacidade?: number; sem_carteiras?: boolean }>;
   elenco: Record<string, Record<string, any>>;
   figurantes?: { orelha?: [number, number]; orelhaPof?: number[]; numero?: [number, number]; blocos?: [number, number]; brilho?: string; cara?: string; escala?: [number, number]; flutua?: boolean };
   tomadas: Tomada[];
@@ -43,6 +44,32 @@ export type Plano = {
   objetos?: Objeto[];
 };
 export const PLANO = planoRaw as unknown as Plano;
+
+/** lugar meio sumido: paredes, móveis e placas ficam translúcidos (o chão fica). */
+const fadeSet = (g: THREE.Object3D, op: number) => {
+  g.traverse((o) => {
+    const m = o as THREE.Mesh; if (!m.isMesh) return;
+    if (m.geometry?.type === "PlaneGeometry" && Math.abs(Math.abs(m.rotation.x) - Math.PI / 2) < 0.01) return; // chão
+    const f = (x: THREE.Material) => { const c = x.clone(); c.transparent = true; c.opacity = op * (x.opacity ?? 1); c.depthWrite = false; return c; };
+    m.material = Array.isArray(m.material) ? m.material.map(f) : f(m.material);
+    m.castShadow = false;
+  });
+};
+/** personagem sumindo: opacidade do corpo inteiro (materiais clonados só na 1ª vez). */
+const setCharOpacity = (root: THREE.Object3D, op: number) => {
+  const u = root.userData;
+  if (op >= 1 && !u.fadeOn) return;
+  if (!u.fadeMats) {
+    u.fadeMats = [] as { m: THREE.Material; o: number }[];
+    root.traverse((o) => {
+      const m = o as THREE.Mesh; if (!m.isMesh) return;
+      const f = (x: THREE.Material) => { const c = x.clone(); u.fadeMats.push({ m: c, o: x.opacity ?? 1, t: x.transparent, d: x.depthWrite }); return c; };
+      m.material = Array.isArray(m.material) ? m.material.map(f) : f(m.material);
+    });
+  }
+  u.fadeOn = op < 1;
+  for (const e of u.fadeMats) { e.m.opacity = e.o * op; e.m.transparent = op < 1 ? true : e.t; e.m.depthWrite = op < 1 ? false : e.d; }
+};
 
 // ---------------- céu e luz ----------------
 const SKIES: Record<string, { top: string; hor: string; sun: string; sunI: number; hemi: number; fog: [number, number] }> = {
@@ -162,7 +189,8 @@ export class Engine {
 
     // cenários: um por lugar, longe uns dos outros (a neblina esconde o resto)
     Object.entries(P.lugares).forEach(([id, L], i) => {
-      const s = buildSet(L.tipo, L.placas ?? [], i + 1);
+      const s = buildSet(L.tipo, L.placas ?? [], i + 1, { semCarteiras: !!L.sem_carteiras });
+      if (L.opacidade !== undefined && L.opacidade < 1) fadeSet(s.g, L.opacidade);
       const o: V = [i * 1400, 0, 0];
       s.g.position.set(...o); R.add(s.g);
       this.sets[id] = { ...s, o, ceu: L.tipo === "vazio" ? "vazio" : L.ceu ?? "dia" };
@@ -313,6 +341,8 @@ export class Engine {
       }
       c.root.rotation.y = r;
       if (sentado) { c.hips.position.y = -0.8; c.legL.rotation.x = -Math.PI / 2; c.legR.rotation.x = -Math.PI / 2; }
+      if (sentado && st.chao) c.root.position.y -= 1.15 * sc;
+      setCharOpacity(c.root, st.opacidade ?? 1);
       pose(c, walking ? "anda" : st.pose ?? "parado", f, i, sentado);
       const talk = st.falaAt !== undefined && (st.fala ?? 0) > 0 && f - st.falaAt < (st.fala ?? 0) * FPS && ((f >> 2) & 1) === 0;
       const ex = cara(st.cara);
@@ -384,6 +414,10 @@ export class Engine {
       if (o.anima === "sobe") p = [p[0], p[1] + Math.max(0, t) * 0.05, p[2]];
       if (o.anima === "neve") { const ph = Math.abs(Math.sin(o.pos[0] * 12.9898 + o.pos[2] * 78.233 + o.pos[1] * 3.7) * 43758.5453) % 1, H = o.queda ?? 6, sp = 0.045 + ph * 0.03; p = [p[0] + Math.sin(f * 0.06 + ph * 6.28) * 0.35, p[1] - ((f * sp + ph * H) % H), p[2] + Math.cos(f * 0.05 + ph * 9) * 0.2]; }
       if (o.anima === "flutua") p = [p[0], p[1] + Math.sin(f * 0.07) * 0.5, p[2]];
+      if (o.anima === "tomba" && de >= 0) { // cai para a frente (+z), girando na base
+        const a = Math.min(1, Math.max(0, t / 14) ** 2) * (Math.PI / 2 - 0.08), h = (o.tam ?? [2, 2, 2])[1] / 2;
+        p = [p[0], p[1] - h + h * Math.cos(a) + 0.1 * Math.sin(a), p[2] + h * Math.sin(a)]; g.rotation.x = a;
+      }
       g.position.set(p[0] - s.o[0], p[1] - s.o[1], p[2] - s.o[2]); g.scale.setScalar(k);
       if (o.gira) g.rotation.y = (o.rot ?? 0) + f * 0.03;
     });

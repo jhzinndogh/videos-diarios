@@ -68,6 +68,7 @@ export const signTex = (text: string, bg: string, fg: string, w = 512, h = 160, 
     g.fillStyle = bg; g.fillRect(0, 0, w, h);
     g.strokeStyle = INK; g.lineWidth = 14; g.strokeRect(7, 7, w - 14, h - 14);
     g.fillStyle = fg; g.font = `900 ${font}px "DejaVu Sans", Arial, sans-serif`;
+    for (let fs = font; fs > 20 && g.measureText(text).width > w - 44; fs -= 4) g.font = `900 ${fs - 4}px "DejaVu Sans", Arial, sans-serif`; // texto longo encolhe para caber
     g.textAlign = "center"; g.textBaseline = "middle";
     g.fillText(text, w / 2, h / 2 + 4);
   });

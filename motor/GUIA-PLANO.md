@@ -37,6 +37,7 @@ Marca `r=0` = de frente para +z. `pos` aceita uma marca (`"A"`) ou `[x, z]` (de 
 | `vazio` | chão escuro com grade roxa, estrelas, lua gigante. Terror cósmico, sonho, revelação | A(0,0) B(4,0) C(-4,0) D(0,-8) E(6,-5) F(-6,-5) G(10,2) H(0,6) |
 
 `ceu`: `dia`, `tarde`, `noite` (o `vazio` já tem céu próprio). Interiores mantêm a câmera dentro das paredes sozinhos.
+Opções extras do lugar: `opacidade` (0-1; paredes, móveis e placas do cenário ficam translúcidos, o chão e os `objetos` não; bom para "o lugar está sumindo") e, no `sala_aula`, `sem_carteiras: true` (tira carteiras e cadeiras; use `figurantes: 0`, porque os figurantes da sala sentam nas carteiras). Para o mesmo lugar em dois estados, declare dois lugares do mesmo `tipo` (ex.: `sala` e `sala_fantasma` com `opacidade: 0.3`). Câmera manual (`cam`) não é presa nas paredes: dá para filmar o `sala_aula` por fora (fachada em z=13, personagens em z 16-22).
 
 ## Elenco
 Chaves livres (`eu`, `zeca`, `dona_odete`...). Use o MESMO `eu` como protagonista. Campos:
@@ -62,6 +63,8 @@ O estado **fica** até mudar. Campos:
   - `flutua`: altura em unidades (flutuando com balanço)
   - `visivel: false` some
   - `sentado: true/false` força sentado/em pé
+  - `chao: true` (com `sentado: true`): sentado no chão em vez de cadeira
+  - `opacidade`: 0-1, o personagem vai sumindo (1 volta ao normal)
 - `figurantes` (global): `orelha [min,max]` (+ `orelhaPof: [palavras]`: cada palavra soma +1 na orelha de todos, com POF escalonado), `numero [min,max]`, `blocos [min,max]`, `brilho`, `escala [min,max]`, `flutua`, `cara` — a cidade inteira segue a regra.
 
 ## Tomadas (câmera)
@@ -78,7 +81,7 @@ Quem fica entre a câmera e o foco some sozinho naquele quadro.
 ## Adesivos, textos e objetos
 - `adesivos`: palavra curta que pula no ar na palavra exata (`"+1"`, `"0"`, `"???"`, `"!!!"`, `"BIP!"`), `em`: ator ou `[x,y,z]` + `lugar`. Um por momento, sem emoji.
 - `textos` = **[TEXTO NA TELA] do roteiro**: poucos, só nos momentos importantes, **20 s ou mais entre eles** (o motor descarta os que vierem antes). Até ~25 caracteres.
-- `objetos`: `tipo` `caixa|placa|bola|cilindro|cone`, `pos` [x,y,z] (y = altura do centro), `tam` [l,a,p], `cor`, `texto` (placa e caixa), `de`/`ate` (índices de palavra), `anima` `cai|cresce|pulsa|sobe|flutua|neve` (`neve`: floco cai em loop de `pos` até `queda` unidades abaixo, padrão 6; use bolas pequenas com `segue` para nevar só sobre alguém), `gira`, `brilho` (0-1), `rot` (rad), `segue` (ator: `pos` vira deslocamento acima da cabeça; bom para fumaça, coroa, nuvem).
+- `objetos`: `tipo` `caixa|placa|bola|cilindro|cone`, `pos` [x,y,z] (y = altura do centro), `tam` [l,a,p], `cor`, `texto` (placa e caixa), `de`/`ate` (índices de palavra), `anima` `cai|cresce|pulsa|sobe|flutua|neve|tomba` (`tomba`: cai para a frente, +z, girando na base; use objeto apoiado no chão) (`neve`: floco cai em loop de `pos` até `queda` unidades abaixo, padrão 6; use bolas pequenas com `segue` para nevar só sobre alguém), `gira`, `brilho` (0-1), `rot` (rad), `segue` (ator: `pos` vira deslocamento acima da cabeça; bom para fumaça, coroa, nuvem).
 
 ## Erros que já aconteceram (confira na folha de quadros)
 - Câmera dentro de banco, parede ou gente: tela de uma cor só. Troque `plano`/`lado` ou use `cam`.

@@ -130,7 +130,7 @@ const loaf = (g: THREE.Object3D, x: number, y: number, z: number, s = 1) => {
   box(g, 1.1 * s, 0.5 * s, 0.6 * s, "#c98a3e", x, y, z, 0.03); box(g, 0.8 * s, 0.15 * s, 0.45 * s, "#e0a85a", x, y + 0.3 * s, z, 0.02);
 };
 
-export const buildSet = (type: SetType, placas: string[] = [], seed = 1): SetInfo => {
+export const buildSet = (type: SetType, placas: string[] = [], seed = 1, opts: { semCarteiras?: boolean } = {}): SetInfo => {
   const g = new THREE.Group();
   const r = rng(seed * 31 + 7);
   const P = (i: number, d: string) => (placas[i] ?? d).toUpperCase();
@@ -187,8 +187,10 @@ export const buildSet = (type: SetType, placas: string[] = [], seed = 1): SetInf
     frame(g, 10, 4.8, -10.6, "#e05a4a"); frame(g, 13.6, 5, 4, "#4aa0e0");
     const desks: Mark[] = [];
     [-7, 0, 7].forEach((x) => [-1.5, 3.5, 8.5].forEach((z) => {
-      box(g, 3.4, 0.3, 2.2, "#c79a5e", x, 2.7, z - 1.9, 0.04); box(g, 0.3, 2.6, 1.8, "#7b7f88", x, 1.3, z - 1.9, false);
-      chair(g, x, z, Math.PI, "#3d6fb0");
+      if (!opts.semCarteiras) {
+        box(g, 3.4, 0.3, 2.2, "#c79a5e", x, 2.7, z - 1.9, 0.04); box(g, 0.3, 2.6, 1.8, "#7b7f88", x, 1.3, z - 1.9, false);
+        chair(g, x, z, Math.PI, "#3d6fb0");
+      }
       desks.push(M(x, z, Math.PI, true));
     }));
     info = { g, interior: true, minY: 3.6, bounds: { x0: -13, x1: 13, z0: -10.4, z1: 12.4 },
