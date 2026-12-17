@@ -7,5 +7,5 @@
 - 06 — A mangueira do Seu Valdemar · Emocionante / Amizade (com humor) · 1:59
 - 07 — O sino que não toca · Mistério Escolar / Cotidiano · 2:08
 - 08 — O primeiro pão · Mistério / Cotidiano · 2:05
-- 09 — O hospital de promessas · Ironia / Sátira Social · FALTOU (sem vídeo)
-- 10 — O cachorro que late pra mim · Ironia / Sátira Social · FALTOU (sem vídeo)
+- 09 — O hospital de promessas · Ironia / Sátira Social · 1:57
+- 10 — O cachorro que late pra mim · Ironia / Sátira Social · 2:03
