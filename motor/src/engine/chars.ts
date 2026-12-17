@@ -86,7 +86,7 @@ export class Char {
   legL = new THREE.Group(); legR = new THREE.Group();
   hat = new THREE.Group();
   blocks: THREE.Mesh[] = [];
-  faceMat: THREE.MeshToonMaterial;
+  faceMat: THREE.MeshStandardMaterial;
   prop = new THREE.Group(); // held in the right hand
   ears: THREE.Group[] = []; // orelhas (estado `orelha`): escondidas até alguém pedir
   look: Look;
@@ -111,7 +111,7 @@ export class Char {
     // head: face on +z
     this.head.position.set(0, 4, 0); this.hips.add(this.head);
     const sk = toon(L.skin);
-    this.faceMat = new THREE.MeshToonMaterial({ color: "#ffffff", gradientMap: (toon(L.skin) as THREE.MeshToonMaterial).gradientMap });
+    this.faceMat = new THREE.MeshStandardMaterial({ color: "#ffffff", roughness: 0.75, metalness: 0 });
     const hm = new THREE.Mesh(geo(1.25, 1.25, 1.25), [sk, sk, sk, sk, this.faceMat, sk]);
     hm.position.y = 0.625; hm.castShadow = true; ink(hm, 1.25, 1.25, 1.25, 0.04);
     this.head.add(hm);

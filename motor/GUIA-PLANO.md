@@ -1,6 +1,6 @@
 # Guia do `plano.json` (motor 3D Remotion + three.js)
 
-O motor é o template `hat-town` da skill **roblox-reels**, transformado num motor genérico: personagens de blocos com rosto desenhado, toon de 3 tons, contorno preto, adesivos, câmera de jogador. Você não escreve código: escreve um `plano.json` ancorado nas palavras da narração.
+O motor é o template `hat-town` da skill **roblox-reels**, transformado num motor genérico: personagens de blocos com rosto desenhado, contorno preto fino, adesivos, câmera de jogador. Acabamento (dez/2026): materiais foscos com sol de sombra suave, luz de céu, névoa no horizonte, céu com nuvens fofas e sol; à noite lua, estrelas, postes acesos com halo e janelas iluminadas; cenários cheios (casas com telhado de duas águas, cercas, caixas de correio, árvores redondas, arbustos, morros e prédios ao fundo; interiores com luminária pendente acesa). Você não escreve código: escreve um `plano.json` ancorado nas palavras da narração.
 
 **A voz é o relógio.** Todo tempo é o **índice global de uma palavra** (`[i]` em `palavras.txt`, gerado por `voz.py`). A tomada começa 2 quadros antes da palavra.
 
@@ -37,6 +37,8 @@ Marca `r=0` = de frente para +z. `pos` aceita uma marca (`"A"`) ou `[x, z]` (de 
 | `vazio` | chão escuro com grade roxa, estrelas, lua gigante. Terror cósmico, sonho, revelação | A(0,0) B(4,0) C(-4,0) D(0,-8) E(6,-5) F(-6,-5) G(10,2) H(0,6) |
 
 `ceu`: `dia`, `tarde`, `noite` (o `vazio` já tem céu próprio). Interiores mantêm a câmera dentro das paredes sozinhos.
+`ceu: "noite"` agora muda o cenário (janelas acesas, postes com halo, poça de luz quente perto do centro), então use-o de propósito. Exteriores com figurantes ganham sozinhos uma multidão de fundo (6-8 pessoas longe das marcas), que segue a regra global de `figurantes`; `figurantes: 0` desliga tudo.
+Copas de árvore somem quando a câmera entra nelas. Fique a ~6 unidades de árvores/postes ao usar `cam` manual em exteriores.
 
 ## Elenco
 Chaves livres (`eu`, `zeca`, `dona_odete`...). Use o MESMO `eu` como protagonista. Campos:

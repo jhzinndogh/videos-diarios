@@ -6,12 +6,25 @@ import { ThreeCanvas } from "@remotion/three";
 import { useThree } from "@react-three/fiber";
 import { Engine, PLANO, W, FPS } from "./engine";
 
+// sombra suave barata: o PCF de 17 amostras vira 4 amostras com mistura bilinear (borda macia de 1 texel).
+// No render por software (swangle) isso corta boa parte do custo da sombra.
+{
+  const SC = THREE.ShaderChunk as unknown as Record<string, string>, src = SC.shadowmap_pars_fragment;
+  const a = src.indexOf("#if defined( SHADOWMAP_TYPE_PCF )"), b = src.indexOf("#elif defined( SHADOWMAP_TYPE_PCF_SOFT )");
+  if (a > 0 && b > a) SC.shadowmap_pars_fragment = src.slice(0, a) + `#if defined( SHADOWMAP_TYPE_PCF )
+      vec2 texelSize = vec2( 1.0 ) / shadowMapSize; vec2 sp = shadowCoord.xy * shadowMapSize - 0.5; vec2 sf = fract( sp ); vec2 suv = ( floor( sp ) + 0.5 ) * texelSize;
+      float s00 = texture2DCompare( shadowMap, suv, shadowCoord.z ), s10 = texture2DCompare( shadowMap, suv + vec2( texelSize.x, 0.0 ), shadowCoord.z );
+      float s01 = texture2DCompare( shadowMap, suv + vec2( 0.0, texelSize.y ), shadowCoord.z ), s11 = texture2DCompare( shadowMap, suv + texelSize, shadowCoord.z );
+      shadow = mix( mix( s00, s10, sf.x ), mix( s01, s11, sf.x ), sf.y );
+    ` + src.slice(b);
+}
+
 const Inner: React.FC = () => {
   const f = useCurrentFrame();
   const { camera, scene, gl } = useThree();
   const eng = useMemo(() => {
-    gl.toneMapping = THREE.NeutralToneMapping;
-    gl.shadowMap.type = THREE.PCFSoftShadowMap;
+    gl.toneMapping = THREE.ACESFilmicToneMapping; gl.toneMappingExposure = 1.0; gl.outputColorSpace = THREE.SRGBColorSpace;
+    gl.shadowMap.type = THREE.PCFShadowMap; // PCF trocado por 4 amostras bilineares (abaixo)
     return new Engine();
   }, [gl, scene]);
   eng.update(f, camera as THREE.PerspectiveCamera, scene);

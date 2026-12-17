@@ -3,7 +3,8 @@
 import * as THREE from "three";
 import planoRaw from "../data/plano.json";
 import palavrasRaw from "../data/palavras.json";
-import { smooth, makeSticker, poseSticker, Sticker, box, toon, sign, canvasTex, rng, INK } from "./kit";
+import { smooth, makeSticker, poseSticker, Sticker, box, toon, sign, canvasTex, rng, INK, halo } from "./kit";
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { Char, Expr, Look, HAT_H } from "./chars";
 import { buildSet, SetInfo, SetType, Mark } from "./sets";
 
@@ -45,12 +46,17 @@ export type Plano = {
 export const PLANO = planoRaw as unknown as Plano;
 
 // ---------------- céu e luz ----------------
-const SKIES: Record<string, { top: string; hor: string; sun: string; sunI: number; hemi: number; fog: [number, number] }> = {
-  dia: { top: "#3e7fd2", hor: "#b8d0ec", sun: "#fff3dc", sunI: 2.4, hemi: 1.15, fog: [90, 330] },
-  tarde: { top: "#6a5bc9", hor: "#ffb37a", sun: "#ffc890", sunI: 2.1, hemi: 1.0, fog: [80, 300] },
-  noite: { top: "#0c1230", hor: "#2b3566", sun: "#9db4ff", sunI: 0.9, hemi: 0.65, fog: [50, 220] },
-  vazio: { top: "#05040d", hor: "#1b1440", sun: "#b9a8ff", sunI: 1.0, hemi: 0.6, fog: [60, 400] },
+type Sky = { top: string; hor: string; sun: string; sunI: number; hemi: number; fog: [number, number]; hs: string; hg: string; nuvem: string; nuvemE: string; disco: number; noite?: boolean; luz?: number };
+const SKIES: Record<string, Sky> = {
+  dia: { top: "#2f6fd0", hor: "#cfe0f2", sun: "#fff1da", sunI: 3.0, hemi: 1.0, fog: [70, 300], hs: "#cfe4ff", hg: "#7f8a5c", nuvem: "#ffffff", nuvemE: "#b9c9de", disco: 1 },
+  tarde: { top: "#5a63c4", hor: "#ffbf88", sun: "#ffbe80", sunI: 2.7, hemi: 0.9, fog: [60, 270], hs: "#ffd2b0", hg: "#7a6a52", nuvem: "#ffe2c8", nuvemE: "#d89a8a", disco: 1 },
+  noite: { top: "#070c24", hor: "#24305c", sun: "#9fb6ff", sunI: 0.6, hemi: 0.45, fog: [45, 210], hs: "#5a70b8", hg: "#2a2a3a", nuvem: "#55618a", nuvemE: "#1c2240", disco: 0, noite: true, luz: 1 },
+  vazio: { top: "#05040d", hor: "#1b1440", sun: "#b9a8ff", sunI: 1.0, hemi: 0.6, fog: [60, 400], hs: "#dfeeff", hg: "#b49f80", nuvem: "#000000", nuvemE: "#000000", disco: 0 },
 };
+// direção do sol (luz e disco no céu) e da lua
+const SUN_DIR = new THREE.Vector3(28, 60, 42).normalize();
+const SUN_DISC = new THREE.Vector3(0.5, 0.36, -0.79).normalize();
+const MOON_DIR = new THREE.Vector3(-0.42, 0.42, -0.8).normalize();
 export let SKY_HOR_NOW = "#b8d0ec";
 
 // ---------------- vocabulário em português ----------------
@@ -145,24 +151,63 @@ export class Engine {
   stickers: (Sticker & { lugar?: string })[] = [];
   shots: (Tomada & { a: number; b: number })[];
   fogRef: THREE.Fog | null = null;
+  lamp: THREE.PointLight; skyFx: THREE.Group; clouds: THREE.Mesh; cloudMat: THREE.MeshStandardMaterial; moon: THREE.Group;
 
   constructor() {
     const R = this.root, P = PLANO;
     this.skyMat = new THREE.ShaderMaterial({
       side: THREE.BackSide, depthWrite: false, fog: false,
-      uniforms: { top: { value: new THREE.Color("#3e7fd2") }, hor: { value: new THREE.Color("#b8d0ec") } },
-      vertexShader: "varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }",
-      fragmentShader: "uniform vec3 top; uniform vec3 hor; varying vec3 vP; void main(){ float h = clamp(vP.y*1.6+0.02,0.0,1.0); gl_FragColor = vec4(mix(hor, top, pow(h,0.8)),1.0); }",
+      uniforms: { top: { value: new THREE.Color("#3e7fd2") }, hor: { value: new THREE.Color("#b8d0ec") }, sunCol: { value: new THREE.Color("#fff1da") },
+        sunDir: { value: SUN_DISC }, sunOn: { value: 1 }, night: { value: 0 } },
+      vertexShader: "varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }",
+      fragmentShader: `uniform vec3 top; uniform vec3 hor; uniform vec3 sunCol; uniform vec3 sunDir; uniform float sunOn; uniform float night; varying vec3 vP;
+        float hash(vec3 p){ p = fract(p*0.3183099+0.1); p *= 17.0; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
+        void main(){
+          vec3 d = normalize(vP); float h = clamp(d.y, 0.0, 1.0);
+          vec3 c = mix(hor, top, pow(clamp(h*1.35+0.01, 0.0, 1.0), 0.55));
+          c = mix(c, hor*1.04, exp(-abs(d.y)*18.0)*0.45);
+          float sd = max(dot(d, sunDir), 0.0);
+          c += sunCol*(pow(sd, 900.0)*6.0 + pow(sd, 60.0)*0.45 + pow(sd, 6.0)*0.10)*sunOn;
+          if (night > 0.5) { float s = hash(floor(d*300.0)); c += vec3(step(0.9972, s))*(0.5+0.5*hash(floor(d*300.0)+3.1))*smoothstep(0.04, 0.3, d.y); }
+          gl_FragColor = vec4(c, 1.0);
+          #include <tonemapping_fragment>
+          #include <colorspace_fragment>
+        }`,
     });
     this.sky = new THREE.Mesh(new THREE.SphereGeometry(700, 32, 16), this.skyMat); this.sky.renderOrder = -10; R.add(this.sky);
     this.hemi = new THREE.HemisphereLight("#dfeeff", "#b49f80", 1.15); R.add(this.hemi);
-    this.sun = new THREE.DirectionalLight("#fff3dc", 2.4); this.sun.castShadow = true; this.sun.shadow.mapSize.set(2048, 2048);
-    const sc = this.sun.shadow.camera; sc.left = -45; sc.right = 45; sc.top = 50; sc.bottom = -40; sc.near = 1; sc.far = 220;
-    this.sun.shadow.bias = -0.0008; this.sun.shadow.normalBias = 0.04; R.add(this.sun); R.add(this.sun.target);
+    this.sun = new THREE.DirectionalLight("#fff3dc", 2.4); this.sun.castShadow = true; this.sun.shadow.mapSize.set(1536, 1536);
+    const sc = this.sun.shadow.camera; sc.left = -45; sc.right = 45; sc.top = 50; sc.bottom = -40; sc.near = 1; sc.far = 300;
+    this.sun.shadow.bias = -0.0006; this.sun.shadow.normalBias = 0.05; R.add(this.sun); R.add(this.sun.target);
+    // luz quente local: luminária dos interiores / postes à noite (uma só, sempre presente: sem recompilar shader)
+    this.lamp = new THREE.PointLight("#ffcf8a", 0, 40, 1.4); R.add(this.lamp);
+    // nuvens fofas (uma malha só), lua e seu halo: seguem a câmera, longe
+    this.skyFx = new THREE.Group(); R.add(this.skyFx);
+    {
+      const rr = rng(4242), parts: THREE.BufferGeometry[] = [];
+      const base = new THREE.SphereGeometry(1, 14, 10);
+      for (let k = 0; k < 16; k++) {
+        const a = (k / 16) * Math.PI * 2 + rr() * 0.3, R0 = 230 + rr() * 170, cy = 55 + rr() * 70;
+        const cx = Math.sin(a) * R0, cz = Math.cos(a) * R0, n = 5 + Math.floor(rr() * 5), sz = 9 + rr() * 9;
+        for (let j = 0; j < n; j++) {
+          const r0 = sz * (0.55 + rr() * 0.6), ox = (j - n / 2) * sz * 0.75 + (rr() - 0.5) * sz * 0.4;
+          const gg = base.clone(); gg.applyMatrix4(new THREE.Matrix4().compose(
+            new THREE.Vector3(cx + ox * Math.cos(a), cy + rr() * sz * 0.5 + (j % 2 ? 0 : sz * 0.25), cz - ox * Math.sin(a)),
+            new THREE.Quaternion(), new THREE.Vector3(r0, r0 * 0.78, r0)));
+          parts.push(gg);
+        }
+      }
+      this.cloudMat = new THREE.MeshStandardMaterial({ color: "#ffffff", roughness: 1, metalness: 0, fog: false, emissive: "#b9c9de", emissiveIntensity: 0.55 });
+      this.clouds = new THREE.Mesh(mergeGeometries(parts, false)!, this.cloudMat); this.clouds.frustumCulled = false; this.skyFx.add(this.clouds);
+      this.moon = new THREE.Group(); this.skyFx.add(this.moon);
+      const mp = MOON_DIR.clone().multiplyScalar(500);
+      const mm = new THREE.Mesh(new THREE.SphereGeometry(16, 24, 16), new THREE.MeshBasicMaterial({ color: "#fff6dc", fog: false, toneMapped: false })); mm.position.copy(mp); this.moon.add(mm);
+      halo(this.moon, "#bcd0ff", mp.x, mp.y, mp.z, 110, 0.55);
+    }
 
     // cenários: um por lugar, longe uns dos outros (a neblina esconde o resto)
     Object.entries(P.lugares).forEach(([id, L], i) => {
-      const s = buildSet(L.tipo, L.placas ?? [], i + 1);
+      const s = buildSet(L.tipo, L.placas ?? [], i + 1, L.tipo === "vazio" ? "vazio" : L.ceu ?? "dia");
       const o: V = [i * 1400, 0, 0];
       s.g.position.set(...o); R.add(s.g);
       this.sets[id] = { ...s, o, ceu: L.tipo === "vazio" ? "vazio" : L.ceu ?? "dia" };
@@ -174,7 +219,7 @@ export class Engine {
       c.root.userData.escala = o.escala ?? 1;
       const au = new THREE.Mesh(new THREE.BoxGeometry(3.1, 6.6, 1.9), new THREE.MeshBasicMaterial({ color: "#ffffff", transparent: true, opacity: 0.28, depthWrite: false, blending: THREE.AdditiveBlending }));
       au.position.y = 2.9; c.root.add(au); au.visible = false; this.aura[id] = au;
-      const b = new THREE.Sprite(new THREE.SpriteMaterial({ map: visor("0"), transparent: true })); b.visible = false; R.add(b); this.badge[id] = b;
+      const b = new THREE.Sprite(new THREE.SpriteMaterial({ map: visor("0"), transparent: true, toneMapped: false })); b.visible = false; R.add(b); this.badge[id] = b;
       const nm = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.4), new THREE.MeshBasicMaterial({ map: nucaMap("1"), transparent: true, depthWrite: false }));
       nm.position.set(0, 0.2, -0.645); nm.rotation.y = Math.PI; nm.visible = false; c.head.add(nm); this.nucaM[id] = nm;
       this.props[id] = {};
@@ -195,15 +240,18 @@ export class Engine {
     const shirts = ["#8a9bb0", "#b08a7a", "#7f9c86", "#a99a7a", "#9a86a8", "#c0a070", "#7a8fa0", "#b0907f", "#d07a5a", "#5a9a9a"];
     const hairs = ["#3b2a20", "#151515", "#7a4a2a", "#c9a35a", "#a8a8a8"];
     Object.entries(P.lugares).forEach(([id, L]) => {
-      const s = this.sets[id]; const n = Math.min(L.figurantes ?? s.extras.length, s.extras.length);
+      const s = this.sets[id]; const n0 = Math.min(L.figurantes ?? s.extras.length, s.extras.length);
+      // multidão de fundo (exteriores): mais gente ao longe sempre que o lugar tem figurantes
+      const spots = n0 > 0 ? [...s.extras.slice(0, n0), ...(s.multidao ?? [])] : [];
+      const n = spots.length;
       for (let i = 0; i < n; i++) {
         const k = this.extras.length;
         const c = new Char({ skin: ["#f1c6a6", "#d9a07c", "#8d5a3b", "#e8b48f", "#b57a52", "#6b4430"][k % 6], shirt: shirts[k % 10], pants: ["#3d4352", "#4a3f35", "#2f3a56"][k % 3], hair: hairs[k % 5], hairStyle: (["short", "pony", "long", "bald", "bun"] as const)[k % 5], hat: ["#5a6e8c", "#8c5a5a", "#5a8c6e", "#8c7a5a"][k % 4] }, F.blocos ? 14 : 0);
         R.add(c.root);
         const num = F.numero ? String(Math.round(F.numero[0] + r() * (F.numero[1] - F.numero[0]))) : undefined;
         const sc = F.escala ? F.escala[0] + r() * (F.escala[1] - F.escala[0]) : 1;
-        this.extras.push({ c, set: id, m: s.extras[i], seed: r() * 100, num, hat: F.blocos ? Math.round(F.blocos[0] + r() * (F.blocos[1] - F.blocos[0])) : 0, sc, fl: !!F.flutua, ear: F.orelha ? F.orelha[0] + r() * (F.orelha[1] - F.orelha[0]) : undefined });
-        if (num) { const b = new THREE.Sprite(new THREE.SpriteMaterial({ map: visor(num), transparent: true })); c.root.userData.badge = b; R.add(b); }
+        this.extras.push({ c, set: id, m: spots[i], seed: r() * 100, num, hat: F.blocos ? Math.round(F.blocos[0] + r() * (F.blocos[1] - F.blocos[0])) : 0, sc, fl: !!F.flutua, ear: F.orelha ? F.orelha[0] + r() * (F.orelha[1] - F.orelha[0]) : undefined });
+        if (num) { const b = new THREE.Sprite(new THREE.SpriteMaterial({ map: visor(num), transparent: true, toneMapped: false })); c.root.userData.badge = b; R.add(b); }
         if (F.brilho) { const au = new THREE.Mesh(new THREE.BoxGeometry(3.1, 6.6, 1.9), new THREE.MeshBasicMaterial({ color: F.brilho, transparent: true, opacity: 0.25, depthWrite: false, blending: THREE.AdditiveBlending })); au.position.y = 2.9; c.root.add(au); }
       }
     });
@@ -271,8 +319,15 @@ export class Engine {
     const sk = SKIES[set.ceu] ?? SKIES.dia;
     (this.skyMat.uniforms.top.value as THREE.Color).set(sk.top); (this.skyMat.uniforms.hor.value as THREE.Color).set(sk.hor);
     SKY_HOR_NOW = sk.hor;
-    this.sun.color.set(sk.sun); this.sun.intensity = sk.sunI; this.hemi.intensity = sk.hemi;
-    this.sun.position.set(O[0] + 28, 60, O[2] + 42); this.sun.target.position.set(O[0], 0, O[2]);
+    const U = this.skyMat.uniforms; (U.sunCol.value as THREE.Color).set(sk.sun); U.sunOn.value = sk.disco; U.night.value = sk.noite ? 1 : 0;
+    this.sun.color.set(sk.sun); this.sun.intensity = sk.sunI * (set.interior ? 0.92 : 1); this.hemi.intensity = sk.hemi;
+    this.hemi.color.set(sk.hs); this.hemi.groundColor.set(sk.hg);
+    this.cloudMat.color.set(sk.nuvem); this.cloudMat.emissive.set(sk.nuvemE);
+    this.clouds.visible = set.ceu !== "vazio"; this.moon.visible = !!sk.noite;
+    // luz local: luminária acesa (interior) ou poça quente dos postes (exterior à noite)
+    const lz = set.luz && (set.interior || sk.noite) ? set.luz : null;
+    this.lamp.intensity = lz ? (set.interior ? (sk.noite ? 170 : 110) : 110) : 0;
+    if (lz) this.lamp.position.set(O[0] + lz[0], lz[1], O[2] + lz[2]);
     if (!scene.fog) scene.fog = new THREE.Fog(sk.hor, sk.fog[0], sk.fog[1]);
     const fog = scene.fog as THREE.Fog; fog.color.set(sk.hor); fog.near = sk.fog[0]; fog.far = sk.fog[1];
     Object.values(this.sets).forEach((s) => { s.g.visible = s === set; s.anim?.(f); });
@@ -399,6 +454,20 @@ export class Engine {
     cam.position.set(...c.p); cam.fov = c.fov; cam.up.set(0, 1, 0); cam.lookAt(...c.l); cam.rotateZ(c.roll); cam.updateProjectionMatrix();
     this.camAhead.copy(cam.position).add(new THREE.Vector3(...sub3(c.l, c.p)).normalize().multiplyScalar(6)).add(new THREE.Vector3(0, 1.2, 0));
     this.sky.position.copy(cam.position);
+    this.skyFx.position.set(cam.position.x, 0, cam.position.z);
+    for (const o of set.occ ?? []) { const wp = o.getWorldPosition(new THREE.Vector3()); o.visible = Math.hypot(wp.x - c.p[0], wp.z - c.p[2]) > o.userData.occ + 1.2 || c.p[1] > 12 * o.userData.occ / 3.6; }
+    {
+      const dx = c.l[0] - c.p[0], dz = c.l[2] - c.p[2], hd = Math.hypot(dx, dz) || 1;
+      const want = Math.min(52, Math.max(15, hd * 1.0 + 9 + Math.max(0, c.p[1] - 8) * 0.6));
+      const half = [15, 20, 26, 34, 44, 52].find((h) => h >= want) ?? 52;
+      const T = new THREE.Vector3(c.l[0] + (dx / hd) * half * 0.3, 0, c.l[2] + (dz / hd) * half * 0.3);
+      const fwd = SUN_DIR.clone().negate(), right = new THREE.Vector3().crossVectors(fwd, new THREE.Vector3(0, 1, 0)).normalize(), up = new THREE.Vector3().crossVectors(right, fwd);
+      const tex = (2 * half) / 1536, tx = Math.round(T.dot(right) / tex) * tex, ty = Math.round(T.dot(up) / tex) * tex, tz = T.dot(fwd);
+      T.copy(right).multiplyScalar(tx).addScaledVector(up, ty).addScaledVector(fwd, tz);
+      this.sun.target.position.copy(T); this.sun.position.copy(T).addScaledVector(SUN_DIR, 130);
+      const sc = this.sun.shadow.camera;
+      if (sc.right !== half) { sc.left = -half; sc.right = half; sc.top = half; sc.bottom = -half; sc.updateProjectionMatrix(); }
+    }
     this.root.updateMatrixWorld(true);
     this.stickers.forEach((s) => { poseSticker(s, f); if (s.lugar && s.lugar !== shot.lugar) s.sprite.visible = false; });
   }
