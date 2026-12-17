@@ -1,0 +1,31 @@
+# 09 — O prefeito que não dorme
+**Premissa:** Nessa cidade, o sol só nasce quando o prefeito acorda; o povo elege um candidato que promete nunca dormir. · **Gênero:** Ironia / Sátira Social · **Final:** C (comédia cíclica)
+**Detalhe plantado:** o cartaz de campanha do Carlão, o prefeito que não dorme, e o vice dele, o Seu Valdemar, dono da barraca de café da praça (0:39) → **Colheita:** o sol não se põe há vinte e três dias porque o vice abastece o prefeito com trinta xícaras de café por dia, pagas pela prefeitura. Prefeito acordado, café vendido. A oposição já promete dormir oito horas: o candidato é dono da fábrica de travesseiro.
+
+## 2. ROTEIRO DE PRODUÇÃO
+| Tempo | Câmera & Visual | Narração |
+|---|---|---|
+| 0:00 | [PLANO ABERTO] cidade escura; o relógio da praça marca onze da manhã; só lanternas acesas | Nessa cidade, o sol só nasce quando o prefeito acorda. |
+| 0:04 | [CLOSE-UP] o prefeito dormindo de máscara de dormir; o relógio marcando meio-dia | E o nosso prefeito acorda ao meio-dia. |
+| 0:07 | [PLANO MÉDIO] padaria escura; Seu Hélio vendendo pão de lanterna na testa | O Seu Hélio vende pão de lanterna na testa. Ninguém sabe se o pão tá queimado. |
+| 0:13 | [WHIP PAN] sala de aula escura; alunos apertando os olhos pra lousa | A escola começa às sete. Mas até o meio-dia é aula de adivinhar. Ninguém enxerga a lousa. |
+| 0:19 | [PLANO MÉDIO] rua; Dona Odete varrendo a calçada de capacete com farol | A Dona Odete varre a calçada de capacete de mineiro. |
+| 0:23 | [PLANO ABERTO] tarde; escurece de repente; a cidade inteira deita onde está · [TEXTO NA TELA] "SONECA = NOITE" | E quando o prefeito tira soneca depois do almoço, anoitece. Quarenta minutos. A cidade inteira cochila junto. |
+| 0:30 | [PLANO MÉDIO] rua escura, quatro da manhã; Caíque na janela; a mãe saindo de casa com balde e vassoura | Eu sou o Caíque. Doze anos. A minha mãe é faxineira. Acorda às quatro. Faz doze anos que ela não vê o sol nascer. |
+| 0:39 | [PLANO MÉDIO] praça; cartaz de campanha: CARLÃO, O PREFEITO QUE NÃO DORME; ao lado, Seu Valdemar com garrafa térmica de café | Aí teve eleição. E apareceu o Carlão. Slogan: o prefeito que não dorme. O vice dele era o Seu Valdemar. Dono da barraca de café da praça. |
+| 0:49 | [PLANO MÉDIO] sala de aula virada em seção eleitoral; fila pra votar no Carlão | O Carlão ganhou de lavada. Até a minha mãe votou. Ela queria ver o sol. |
+| 0:55 | [PLANO ABERTO] primeiro dia; o sol nascendo às cinco; o povo comemorando na praça · [TEXTO NA TELA] "SOL ÀS CINCO!" | No primeiro dia, o sol nasceu às cinco. A praça inteira chorou de emoção. |
+| 1:00 | [PLANO MÉDIO] o relógio da praça marca meia-noite; o sol continua lá em cima | Só que ele não se pôs. Meia-noite, sol. Três da manhã, sol. |
+| 1:05 | [CLOSE-UP] o patrão da mãe apontando pro céu: ainda é dia | O patrão da minha mãe disse: Ainda é dia. Volta pro serviço. |
+| 1:10 | [PLANO MÉDIO] sala de aula; a professora bocejando; a aula que não termina | A escola não tinha mais hora pra acabar. O dia não acabava. Eu fiz prova de matemática por dezenove horas. |
+| 1:17 | [WHIP PAN] padaria; Seu Hélio virando a placa ABERTO e FECHADO sem parar, de olheira | O Seu Hélio não sabia mais se abria ou se fechava. Virava a plaquinha de cinco em cinco minutos. |
+| 1:25 | [PLANO ABERTO] a cidade inteira com olheiras enormes, debaixo do sol · [TEXTO NA TELA] "DIA 23" | Vinte e três dias de sol. A cidade inteira com olheira. A minha mãe dormia em pé, segurando a vassoura. |
+| 1:32 | [PLANO MÉDIO] prefeitura; Caíque entrando; o Carlão de olho arregalado na mesa | Aí eu fui na prefeitura. Pedir pro Carlão dormir só um pouquinho. Uma soneca. Pela minha mãe. |
+| 1:39 | [CLOSE-UP] a mesa com dezenas de xícaras vazias e uma nota: CAFÉ DO VICE, PAGO PELA PREFEITURA | Na mesa dele tinha trinta xícaras. Todas do café do Seu Valdemar. Pago pela prefeitura. |
+| 1:45 | [CLOSE-UP] Seu Valdemar sorrindo, enchendo mais uma xícara | O Seu Valdemar serviu mais uma. E disse: Prefeito acordado, café vendido. |
+| 1:49 | [PLANO MÉDIO] Caíque saindo da prefeitura, olhando a praça | Eu saí de lá sem falar nada. Na praça, já tinha campanha nova. |
+| 1:54 | [PLANO MÉDIO] cartaz novo: BETO, O PREFEITO QUE DORME OITO HORAS · [TEXTO NA TELA] "DORMIR 8 HORAS" | O candidato da oposição é o Beto. Ele promete dormir oito horas por dia. A cidade inteira já ama ele. |
+| 2:02 | [CLOSE-UP] o Beto sorrindo na frente da loja dele: FÁBRICA DE TRAVESSEIRO DO BETO | O Beto é dono da fábrica de travesseiro. |
+
+## 3. BLOCO DE NARRAÇÃO LIMPO
+Nessa cidade, o sol só nasce quando o prefeito acorda. E o nosso prefeito acorda ao meio-dia. O Seu Hélio vende pão de lanterna na testa. Ninguém sabe se o pão tá queimado. A escola começa às sete. Mas até o meio-dia é aula de adivinhar. Ninguém enxerga a lousa. A Dona Odete varre a calçada de capacete de mineiro. E quando o prefeito tira soneca depois do almoço, anoitece. Quarenta minutos. A cidade inteira cochila junto. Eu sou o Caíque. Doze anos. A minha mãe é faxineira. Acorda às quatro. Faz doze anos que ela não vê o sol nascer. Aí teve eleição. E apareceu o Carlão. Slogan: o prefeito que não dorme. O vice dele era o Seu Valdemar. Dono da barraca de café da praça. O Carlão ganhou de lavada. Até a minha mãe votou. Ela queria ver o sol. No primeiro dia, o sol nasceu às cinco. A praça inteira chorou de emoção. Só que ele não se pôs. Meia-noite, sol. Três da manhã, sol. O patrão da minha mãe disse: Ainda é dia. Volta pro serviço. A escola não tinha mais hora pra acabar. O dia não acabava. Eu fiz prova de matemática por dezenove horas. O Seu Hélio não sabia mais se abria ou se fechava. Virava a plaquinha de cinco em cinco minutos. Vinte e três dias de sol. A cidade inteira com olheira. A minha mãe dormia em pé, segurando a vassoura. Aí eu fui na prefeitura. Pedir pro Carlão dormir só um pouquinho. Uma soneca. Pela minha mãe. Na mesa dele tinha trinta xícaras. Todas do café do Seu Valdemar. Pago pela prefeitura. O Seu Valdemar serviu mais uma. E disse: Prefeito acordado, café vendido. Eu saí de lá sem falar nada. Na praça, já tinha campanha nova. O candidato da oposição é o Beto. Ele promete dormir oito horas por dia. A cidade inteira já ama ele. O Beto é dono da fábrica de travesseiro.

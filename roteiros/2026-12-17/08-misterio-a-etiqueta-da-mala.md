@@ -1,0 +1,34 @@
+# 08 — A etiqueta da mala
+**Premissa:** Nessa cidade, quando alguém se muda, a mala cresce do tamanho da saudade e a etiqueta mostra do que a pessoa vai sentir mais falta; a rua aposta na etiqueta da Duda. · **Gênero:** Mistério / Cotidiano (com família) · **Final:** B (revelação carinhosa com negação seca) · **Modelo:** casa-do-que-ama
+**Detalhe plantado:** na porta do quarto da Duda tem uma placa: proibido pirralho. E pirralho é o Benício (0:42) → **Colheita:** no ponto de ônibus, a mala cresce maior que o ônibus, presa pela fita larga que ela comprou, e a etiqueta diz: pirralho. Ninguém entende, só o Benício. Pistas no meio: três rolos de fita, o banco do ponto removido, o desenho assistido junto. Ela diz que pirralho é o nome do travesseiro dela.
+
+## 2. ROTEIRO DE PRODUÇÃO
+| Tempo | Câmera & Visual | Narração |
+|---|---|---|
+| 0:00 | [PLANO MÉDIO] rua com ponto de ônibus; uma mala de rodinha crescendo ao lado de uma moça | Nessa cidade, quando alguém se muda, a mala cresce do tamanho da saudade. |
+| 0:05 | [CLOSE-UP] a etiqueta da mala acendendo com um nome | E na etiqueta aparece do que você vai sentir mais falta. |
+| 0:09 | [PLANO MÉDIO] Seu Hélio com uma mala do tamanho de um forno; etiqueta FORNO | O Seu Hélio foi pra praia um fim de semana. A mala dele era do tamanho do forno. Etiqueta: forno. |
+| 0:17 | [WHIP PAN] Dona Odete com uma pochete minúscula; etiqueta NINGUÉM | A Dona Odete foi visitar a irmã. A mala dela virou uma pochete. Etiqueta: ninguém. |
+| 0:23 | [PLANO MÉDIO] Zeca e uma mala entalada na porta do ônibus parado; etiqueta WI-FI | O Zeca foi pro acampamento. A mala travou a porta do ônibus. Etiqueta: wi-fi. |
+| 0:28 | [PLANO ABERTO] prefeitura; o ex-prefeito entalado na porta com uma mala gigante; etiqueta COFRE · [TEXTO NA TELA] "MALA = SAUDADE" | E o ex-prefeito, no último dia, ficou entalado na porta da prefeitura. Etiqueta: cofre. |
+| 0:33 | [PLANO MÉDIO] sala de jantar; Benício pequeno; a mãe com mala etiqueta BENÍCIO; o pai com mala etiqueta CHURRASQUEIRA | Eu sou o Benício. Oito anos. Quando a minha mãe viaja, a etiqueta dela diz Benício. A do meu pai diz churrasqueira. |
+| 0:42 | [CLOSE-UP] a porta do quarto da Duda com uma placa: PROIBIDO PIRRALHO | E tem a Duda. Minha irmã. Dezessete anos. Na porta do quarto dela tem uma placa: proibido pirralho. Pirralho sou eu. |
+| 0:50 | [PLANO MÉDIO] Duda apoiando o celular na cabeça do Benício pra gravar vídeo de dança | Ela usa a minha cabeça de apoio pro celular. Pra gravar vídeo de dança. |
+| 0:55 | [PLANO MÉDIO] sala; Duda trocando o desenho da TV pelo programa dela | Ela troca o meu desenho pelo programa dela. Bem na hora do final. |
+| 1:00 | [CLOSE-UP] Duda com celular, cabelo e a foto do namorado Igor flutuando em volta · [TEXTO NA TELA] "OS 3 AMORES DA DUDA" | Ela ama três coisas: o celular, o cabelo e o namorado, o Igor. Eu não tô na lista. |
+| 1:07 | [PLANO ABERTO] rua com ponto de ônibus; Duda, a família e os vizinhos; a mala ainda pequena | Aí a Duda passou na faculdade. Em outra cidade. A rua inteira foi pro ponto de ônibus ver a mala. |
+| 1:15 | [PLANO MÉDIO] vizinhos com papel de aposta | A Dona Odete apostou no Igor. O Zeca apostou no carregador. Meu pai apostou na comida da minha mãe. |
+| 1:22 | [CLOSE-UP] Benício emburrado, de braços cruzados | Eu apostei no espelho do banheiro. Ela mora no espelho. |
+| 1:26 | [PLANO MÉDIO] padaria; Duda comprando três rolos de fita larga | Mas naquela semana ela fez umas coisas estranhas. Comprou três rolos de fita de mala. Da larga. |
+| 1:33 | [PLANO MÉDIO] ponto de ônibus; o pai tirando o banco, Duda apontando | Pediu pro meu pai tirar o banco do ponto de ônibus. Disse que ia precisar do espaço. |
+| 1:39 | [CLOSE-UP] Duda e Benício no sofá; ela sem celular, assistindo desenho com ele | E no último dia, ela me deixou escolher o desenho. E assistiu comigo. Sem celular. Eu fiquei com medo. |
+| 1:47 | [PLANO MÉDIO] ponto de ônibus; Duda pega a alça; a mala começa a crescer · [TEXTO NA TELA] "VAI CRESCER" | Aí ela pegou a alça. E a mala começou a crescer. |
+| 1:51 | [PLANO ABERTO] a mala maior que o ponto, maior que o ônibus parado; a fita larga segurando tudo | Passou do ponto. Passou do ônibus. A fita larga segurou tudo. Ela já sabia. |
+| 1:56 | [ZOOM-IN] a etiqueta virada pra baixo; os vizinhos se abaixando pra ler | A etiqueta tava virada pra baixo. A rua inteira se abaixou pra ler. |
+| 2:01 | [CLOSE-UP] Igor lendo a etiqueta, confuso: PIRRALHO | O Igor leu em voz alta: Pirralho. E perguntou: Quem é pirralho? |
+| 2:06 | [PLANO MÉDIO] todos se olhando; a mãe chorando; Benício parado, entendendo | Ninguém sabia. Só eu. A minha mãe chorou. A Dona Odete devolveu as apostas. |
+| 2:11 | [CLOSE-UP] Duda vermelha, puxando a mala gigante | Eu olhei pra Duda. Ela tava vermelha. Mais vermelha que a mala. |
+| 2:16 | [CLOSE-UP] Duda de braços cruzados, desviando o olhar | Ela disse que pirralho é o nome do travesseiro dela. |
+
+## 3. BLOCO DE NARRAÇÃO LIMPO
+Nessa cidade, quando alguém se muda, a mala cresce do tamanho da saudade. E na etiqueta aparece do que você vai sentir mais falta. O Seu Hélio foi pra praia um fim de semana. A mala dele era do tamanho do forno. Etiqueta: forno. A Dona Odete foi visitar a irmã. A mala dela virou uma pochete. Etiqueta: ninguém. O Zeca foi pro acampamento. A mala travou a porta do ônibus. Etiqueta: wi-fi. E o ex-prefeito, no último dia, ficou entalado na porta da prefeitura. Etiqueta: cofre. Eu sou o Benício. Oito anos. Quando a minha mãe viaja, a etiqueta dela diz Benício. A do meu pai diz churrasqueira. E tem a Duda. Minha irmã. Dezessete anos. Na porta do quarto dela tem uma placa: proibido pirralho. Pirralho sou eu. Ela usa a minha cabeça de apoio pro celular. Pra gravar vídeo de dança. Ela troca o meu desenho pelo programa dela. Bem na hora do final. Ela ama três coisas: o celular, o cabelo e o namorado, o Igor. Eu não tô na lista. Aí a Duda passou na faculdade. Em outra cidade. A rua inteira foi pro ponto de ônibus ver a mala. A Dona Odete apostou no Igor. O Zeca apostou no carregador. Meu pai apostou na comida da minha mãe. Eu apostei no espelho do banheiro. Ela mora no espelho. Mas naquela semana ela fez umas coisas estranhas. Comprou três rolos de fita de mala. Da larga. Pediu pro meu pai tirar o banco do ponto de ônibus. Disse que ia precisar do espaço. E no último dia, ela me deixou escolher o desenho. E assistiu comigo. Sem celular. Eu fiquei com medo. Aí ela pegou a alça. E a mala começou a crescer. Passou do ponto. Passou do ônibus. A fita larga segurou tudo. Ela já sabia. A etiqueta tava virada pra baixo. A rua inteira se abaixou pra ler. O Igor leu em voz alta: Pirralho. E perguntou: Quem é pirralho? Ninguém sabia. Só eu. A minha mãe chorou. A Dona Odete devolveu as apostas. Eu olhei pra Duda. Ela tava vermelha. Mais vermelha que a mala. Ela disse que pirralho é o nome do travesseiro dela.

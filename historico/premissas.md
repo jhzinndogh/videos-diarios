@@ -39,3 +39,13 @@
 2026-12-16 · [animado] Nessa cidade, o primeiro pão do dia sai do forno com a cara do primeiro cliente (o primeiro pão)
 2026-12-16 · [animado] Nessa cidade, toda promessa de campanha não cumprida vira um tijolo no quintal de quem votou (o hospital de promessas)
 2026-12-16 · [animado] Nessa cidade, quem passa mais de uma hora por dia no celular vai ficando transparente (o cachorro que late pra mim)
+2026-12-17 · Nessa cidade, todo ciúme vira um cacto que nasce na cabeça, do tamanho do ciúme (o cacto do Caio) [casa-do-que-ama]
+2026-12-17 · Nessa cidade, quando alguém ronca, a casa inteira sai do chão (a casa que bate na lua)
+2026-12-17 · Nessa cidade, todo quintal tem uma escada que ganha um degrau por ano de vida; quando encosta na lua, a lua chama o dono (a plaquinha do meu vô)
+2026-12-17 · Nessa cidade, depois da meia-noite aparece um balão em cima da cabeça com o que você está pensando (o banco do Seu Jairo)
+2026-12-17 · Nessa cidade, quando você sente orgulho de alguém, você cresce um metro por orgulho, só por um dia (a vó de doze metros) [casa-do-que-ama]
+2026-12-17 · Nessa cidade, cada abraço deixa a sua cor na roupa do outro por um dia, e ninguém sabe a própria cor (a mancha amarela)
+2026-12-17 · Nessa cidade, quando alguém pergunta quem foi, a cadeira do culpado sobe um palmo (a cadeira do diretor)
+2026-12-17 · Nessa cidade, quando alguém se muda, a mala cresce do tamanho da saudade e a etiqueta diz do que vai sentir falta (a etiqueta da mala) [casa-do-que-ama]
+2026-12-17 · Nessa cidade, o sol só nasce quando o prefeito acorda (o prefeito que não dorme)
+2026-12-17 · Nessa cidade, toda notícia falsa repassada no grupo da família vira verdade por um dia (a sidade esiste)
