@@ -3,8 +3,8 @@
 - 02 — O lençol de casal · Comédia Absurda / Exagero · 2:03
 - 03 — Os espantalhos viraram · Suspense / Terror Urbano · 1:55
 - 04 — O botão depois do sete · Suspense / Terror Urbano · 2:07
-- 05 — O dinossauro roxo · Emocionante / Família (com humor) · FALTOU (sem vídeo)
-- 06 — A mangueira do Seu Valdemar · Emocionante / Amizade (com humor) · FALTOU (sem vídeo)
+- 05 — O dinossauro roxo · Emocionante / Família (com humor) · 2:07
+- 06 — A mangueira do Seu Valdemar · Emocionante / Amizade (com humor) · 1:59
 - 07 — O sino que não toca · Mistério Escolar / Cotidiano · FALTOU (sem vídeo)
 - 08 — O primeiro pão · Mistério / Cotidiano · FALTOU (sem vídeo)
 - 09 — O hospital de promessas · Ironia / Sátira Social · FALTOU (sem vídeo)
