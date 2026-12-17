@@ -5,7 +5,7 @@
 - 04 — O botão depois do sete · Suspense / Terror Urbano · 2:07
 - 05 — O dinossauro roxo · Emocionante / Família (com humor) · 2:07
 - 06 — A mangueira do Seu Valdemar · Emocionante / Amizade (com humor) · 1:59
-- 07 — O sino que não toca · Mistério Escolar / Cotidiano · FALTOU (sem vídeo)
-- 08 — O primeiro pão · Mistério / Cotidiano · FALTOU (sem vídeo)
+- 07 — O sino que não toca · Mistério Escolar / Cotidiano · 2:08
+- 08 — O primeiro pão · Mistério / Cotidiano · 2:05
 - 09 — O hospital de promessas · Ironia / Sátira Social · FALTOU (sem vídeo)
 - 10 — O cachorro que late pra mim · Ironia / Sátira Social · FALTOU (sem vídeo)
