@@ -1,8 +1,8 @@
 # Vídeos de 2026-12-17-animado
 - 01 — O gorro da Lívia · Comédia Absurda / Exagero · 2:29
 - 02 — O filho emprestado · Comédia Absurda / Exagero · 2:18
-- 03 — A foto da estante · Suspense / Terror Urbano · FALTOU (sem vídeo)
-- 04 — A tampa do céu · Suspense / Terror Cósmico · FALTOU (sem vídeo)
+- 03 — A foto da estante · Suspense / Terror Urbano · 2:08
+- 04 — A tampa do céu · Suspense / Terror Cósmico · 1:59
 - 05 — O bolo do meu vô · Emocionante / Família · FALTOU (sem vídeo)
 - 06 — As pegadas laranja · Emocionante / Amizade · FALTOU (sem vídeo)
 - 07 — A merenda roxa · Mistério Escolar / Cotidiano · FALTOU (sem vídeo)
