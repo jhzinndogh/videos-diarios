@@ -1,0 +1,11 @@
+# Vídeos de 2026-12-17
+- 01 — O cacto do Caio · Comédia Absurda / Exagero (com final de família) · FALTOU (sem vídeo)
+- 02 — A casa que bate na lua · Comédia Absurda / Exagero · 2:11
+- 03 — A plaquinha do meu vô · Suspense / Terror Cósmico · FALTOU (sem vídeo)
+- 04 — O banco do Seu Jairo · Suspense / Terror Urbano · FALTOU (sem vídeo)
+- 05 — A vó de doze metros · Emocionante / Família (com humor) · FALTOU (sem vídeo)
+- 06 — A mancha amarela · Emocionante / Família · FALTOU (sem vídeo)
+- 07 — A cadeira do diretor · Mistério Escolar / Cotidiano · FALTOU (sem vídeo)
+- 08 — A etiqueta da mala · Mistério / Cotidiano (com família) · FALTOU (sem vídeo)
+- 09 — O prefeito que não dorme · Ironia / Sátira Social · FALTOU (sem vídeo)
+- 10 — A sidade esiste · Ironia / Sátira Social · FALTOU (sem vídeo)
