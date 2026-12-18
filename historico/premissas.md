@@ -69,3 +69,13 @@
 2026-12-18 · Nessa cidade, aos quinze anos aparece no pulso um balão gigante no formato do que você mais tem medo de perder (o balão do Teco) [casa-do-que-ama]
 2026-12-18 · Nessa cidade, o preço de tudo flutua numa plaquinha e sobe conforme a sua cara de vontade (a taxa de olho fechado)
 2026-12-18 · Nessa cidade, o funcionário do mês fica pendurado dentro do quadro na parede, trabalhando de lá (o funcionário do mês)
+2026-12-18-animado · Nessa cidade, o seu nariz tem a forma da comida que você mais comeu na vida (o nariz de chuchu) [estilo-de-regra]
+2026-12-18-animado · Nessa cidade, quem diz tô chegando sem estar chegando aparece na hora no lugar, do jeito que estiver (a gravata no chuveiro)
+2026-12-18-animado · Nessa cidade, todo desenho de criança ganha vida à noite e volta pro papel quando o sol nasce (o giz preto)
+2026-12-18-animado · Nessa cidade, o seu reflexo na poça d'água mostra você daqui a vinte anos (a poça do Martim)
+2026-12-18-animado · Nessa cidade, o portão da sua casa tem a forma da última coisa que te fez chorar (o portão do meu vô) [estilo-de-regra]
+2026-12-18-animado · Nessa cidade, todo cachorro fala uma única frase na vida (a frase do Pipoca)
+2026-12-18-animado · Nessa cidade, toda carteira de escola sussurra o último pensamento de quem sentou nela (a carteira do canto)
+2026-12-18-animado · Nessa cidade, a sua cama tem a forma do lugar onde você mais queria estar (a cama do vizinho) [estilo-de-regra]
+2026-12-18-animado · Nessa cidade, toda reunião que podia ter sido um e-mail vira um e-mail com todo mundo dentro, e só sai quando alguém lê (a reunião que virou e-mail)
+2026-12-18-animado · Nessa cidade, quem ganha mais de dez salários mínimos não consegue ver nem ouvir quem ganha menos (a casa inteligente)
