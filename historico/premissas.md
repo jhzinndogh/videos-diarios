@@ -59,3 +59,13 @@
 2026-12-17-animado · Nessa cidade, o travesseiro amanhece com a forma do que você sonhou (o travesseiro do meu pai) [estilo-regra-referencia]
 2026-12-17-animado · Nessa cidade, a sua cadeira tem o tamanho da importância do seu cargo (a cadeira da minha mãe) [estilo-regra-referencia]
 2026-12-17-animado · Nessa cidade, todo termo de uso que você aceita sem ler vira verdade na hora (os termos de uso)
+2026-12-18 · Nessa cidade, quando você abraça alguém, os seus braços esticam do tamanho do carinho (o abraço da Bia) [casa-do-que-ama]
+2026-12-18 · Nessa cidade, quem fala pode deixar comigo ganha um clone que faz tudo pior; só um obrigado desfaz (os quarenta pais)
+2026-12-18 · Nessa cidade, todo meio-dia uma mão gigante desce do céu e muda uma coisa de lugar (a mão do meio-dia)
+2026-12-18 · Nessa cidade, a lousa da escola amanhece com uma frase escrita, e a frase sempre acontece (o R ao contrário)
+2026-12-18 · Nessa cidade, quando alguém se preocupa com você, nasce um guarda-chuva na sua cabeça, da cor de quem se preocupa (o guarda-chuva preto) [casa-do-que-ama]
+2026-12-18 · Nessa cidade, a primeira risada junto com alguém te dá a chave da casa dela; se ela te esquecer, a chave para de abrir (a chave do meu vô)
+2026-12-18 · Nessa cidade, tudo que você apaga com borracha some de verdade (o dia dezenove)
+2026-12-18 · Nessa cidade, aos quinze anos aparece no pulso um balão gigante no formato do que você mais tem medo de perder (o balão do Teco) [casa-do-que-ama]
+2026-12-18 · Nessa cidade, o preço de tudo flutua numa plaquinha e sobe conforme a sua cara de vontade (a taxa de olho fechado)
+2026-12-18 · Nessa cidade, o funcionário do mês fica pendurado dentro do quadro na parede, trabalhando de lá (o funcionário do mês)
